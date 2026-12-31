@@ -1,0 +1,37 @@
+CRÉDITOS DO MAPMAKER
+
+Os móveis, portas, janelas, pedras e postes são de artistas, não gerados por IA.
+
+Poly Haven (CC0, domínio público) - polyhaven.com
+  Quase todos os móveis e objetos, pedras, plantas, postes, escada de incêndio,
+  portas, janelas e várias texturas de chão e parede.
+
+ambientCG (CC0, domínio público) - ambientcg.com
+  Texturas de tijolo, concreto, metal, tecido, rocha, carpete e azulejo.
+
+Fitout Assets (CC0) e A-Frame Enviropacks (texturas CC0 do Poly Haven e ambientCG)
+  Pisos de madeira, mármore, granilite e reboco.
+
+Petar A. Mavrodiev, Asset Library (CC BY 4.0)
+  Manchas de parede e chão (óleo, pneu, ferrugem, corrosão, infiltração, rachadura, encardido).
+  npmjs.com/package/com.mavrodiev.asset-library
+  Mudanças: recortadas e reduzidas. Licença: creativecommons.org/licenses/by/4.0
+
+Amazon Lumberyard Bistro (CC BY 4.0) - Amazon Lumberyard, ORCA, 2017
+  Tijolos da fachada, folha de hera e telhas de ardósia, esmaltada e de barro.
+  developer.nvidia.com/orca/amazon-lumberyard-bistro
+  Versão usada: github.com/Jamsers/Bistro-Demo-Tweaked (Logan Preshaw). Mudanças: cortado e recolorido.
+  Licença: creativecommons.org/licenses/by/4.0
+
+Khronos glTF Sample Assets (CC0)
+  ToyCar: Guido Odendahl e Eric Chadwick (o carro enferrujado). ScatteringSkull: Vladimir Petkovic (a caveira).
+
+Letras das placas e grafites (SIL Open Font License e Apache 2.0, via Fontsource)
+  Bebas Neue, Londrina Solid, Stardos Stencil, Rye, Cinzel, UnifrakturCook, Pirata One, Bungee,
+  Black Ops One, Special Elite, Pacifico, Tilt Neon, Neonderthaw, Monoton, Creepster,
+  Rubik Spray Paint, Rubik Wet Paint, Permanent Marker, Sedgwick Ave Display, Noto Sans JP.
+
+Programas dentro do Mapmaker: three.js (MIT) e meshoptimizer (MIT).
+
+Feito por mim (Claude): o editor, o cálculo da luz, paredes, colunas, cercas, toldos, placas,
+piscinas, escadas, telhados, o terreno, a chama animada e os roteiros da mesa.

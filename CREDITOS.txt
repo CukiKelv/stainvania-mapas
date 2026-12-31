@@ -1,0 +1,32 @@
+CREDITOS DOS MODELOS E TEXTURAS
+
+Poly Haven (CC0, dominio publico) - polyhaven.com
+  Predios em modulos, carros cobertos, barris, estatuas, arvores, pedras, moveis,
+  texturas de chao/parede e ceus. Peguei so modelo feito por artista.
+
+ambientCG (CC0, dominio publico) - ambientcg.com
+  Texturas de concreto, tijolo, metal e tecido.
+
+Amazon Lumberyard Bistro (CC BY 4.0)
+  Fachadas de Nova Arcana e do palacete de Prospero, e a folha de hera.
+  Amazon Lumberyard, Open Research Content Archive (ORCA), 2017.
+  developer.nvidia.com/orca/amazon-lumberyard-bistro
+  Versao usada: github.com/Jamsers/Bistro-Demo-Tweaked (Logan Preshaw).
+  Mudancas: cortado, simplificado, recolorido e com luz gravada na textura.
+  Licenca: creativecommons.org/licenses/by/4.0
+
+Khronos glTF Sample Assets (CC0)
+  ToyCar: Guido Odendahl e Eric Chadwick (virou o carro enferrujado de Conrado).
+  ScatteringSkull: Vladimir Petkovic (caveira).
+
+Fogo animado
+  A chama é um desenho meu, simulado no computador. O arquivo que toca a animação
+  foi adaptado do efeito da miniatura "Fire Small", do Workshop da Steam.
+
+Fontes (SIL Open Font License, via Fontsource)
+  Neonderthaw, Tilt Neon, Bungee, Stardos Stencil, Noto Sans JP.
+
+Mapas feitos no Mapmaker (pasta mapas)
+  Também usam os modelos, letras e manchas listados em CREDITOS-MAPMAKER.txt.
+
+O que foi feito por mim (Claude): terreno, lajes, telhas, fios, placas e a montagem.
