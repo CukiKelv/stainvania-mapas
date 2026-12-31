@@ -18,13 +18,133 @@ Petar A. Mavrodiev, Asset Library (CC BY 4.0)
   Mudanças: recortadas e reduzidas. Licença: creativecommons.org/licenses/by/4.0
 
 Amazon Lumberyard Bistro (CC BY 4.0) - Amazon Lumberyard, ORCA, 2017
-  Tijolos da fachada, folha de hera e telhas de ardósia, esmaltada e de barro.
+  Tijolos da fachada, folhas (hera, cerca viva, parede de plantas) e telhas de ardósia, esmaltada e de barro.
   developer.nvidia.com/orca/amazon-lumberyard-bistro
   Versão usada: github.com/Jamsers/Bistro-Demo-Tweaked (Logan Preshaw). Mudanças: cortado e recolorido.
   Licença: creativecommons.org/licenses/by/4.0
 
 Khronos glTF Sample Assets (CC0)
   ToyCar: Guido Odendahl e Eric Chadwick (o carro enferrujado). ScatteringSkull: Vladimir Petkovic (a caveira).
+
+Grafites prontos (CC BY 4.0): recortados de muros escaneados em 3D. A pintura é de quem grafitou; a captura é de:
+  Mudanças: retrato reto da parede, fundo tirado, tamanho reduzido.
+
+  Alben Tan: Rusty Gate With Graffiti in Philippines  https://sketchfab.com/3d-models/2d536a69cf98419381b63f0a939274b6
+    aqui: Portão pichado
+  alexdelker: Day 164: Graffiti Wall  https://sketchfab.com/3d-models/13038c826e7a42938be0e4c018690479
+    aqui: Preto e prata, Wildstyle azul e roxo, Letras pretas com neon
+  alexdelker: 268: Graffiti Building  https://sketchfab.com/3d-models/d648a8f5301e49008d6a10d8d6346f7b
+    aqui: Bolha cromada, Wildstyle rosa gigante
+  alexdelker: Day 82: 2nd St. Graffiti  https://sketchfab.com/3d-models/05536ef598f24109993cc290afd1006b
+    aqui: Prata e vermelho, Contorno na chapa
+  alexdelker: Day 106: Graffiti Wall  https://sketchfab.com/3d-models/3b3f71136ae648a3830a37cc3546bcdd
+    aqui: Vinho com escamas, Preto e branco comprido, Peça água e verde, Letras pretas compridas
+  alexdelker: Day 173: Graffiti Barriers  https://sketchfab.com/3d-models/3401e4415ee54005923785abec8cd4cf
+    aqui: Peça preta e ciano, Prata com estrelas
+  artfletch: Brick Lane Graffiti  https://sketchfab.com/3d-models/4c68d01b9b074044b00dadb526abc8ae
+    aqui: Letras no arco-íris
+  Arthur.Zim: Low Poly Graffiti Barrier  https://sketchfab.com/3d-models/204e379000b148d7939e1ea3b04b5801
+    aqui: Mureta cheia de tags, Tag ciano, Tag branca, Tag vermelha
+  Austin Beaulier: Industrial graffiti door with brick wall  https://sketchfab.com/3d-models/45e333cbd80d4511aa8bb4166af8f1cd
+    aqui: Bolha branca, Coração
+  Austin Beaulier: Melrose Los Angeles Street Art (iPhone 12 lidar)  https://sketchfab.com/3d-models/1a23fe103f124732b6115a9fc7453299
+    aqui: Cromo grande, Cromo curvo
+  craggle: Graffiti on Industrial Roller Door  https://sketchfab.com/3d-models/3ccc4ac22fb84672861fc08f3bfd4c13
+    aqui: Letras verdes, Letras creme
+  David Ferguson: Manchester Graffiti  https://sketchfab.com/3d-models/efe6b75213314c17b1af2aaeef6a8c52
+    aqui: Bolhas pretas e neon, Letras laranja e petróleo
+  David Ferguson: Glasgow Speirs Wharf Graffiti 1  https://sketchfab.com/3d-models/7a4c26b99c374992a48ba80f9504f5aa
+    aqui: Azul com contorno branco, Letras brancas no rosa, Quebrado vermelho e prata, Letras em caixa vermelha
+  David Ferguson: Manchester Mason Street Graffiti  https://sketchfab.com/3d-models/e255ae7c8a424a19be1715846647a926
+    aqui: Peça listrada, Letras verde-petróleo, Abelha
+  dtmcnamara: Wall fo Graffiti (video to mesh) 2  https://sketchfab.com/3d-models/03faae7d1d1441cca0053041464ebb2a
+    aqui: Lilás no pôr do sol, Azul 3D, Osso 3D, Neon colorido, Metal 3D roxo
+  jtressle: Graffiti Wall at Venice Beach, CA  https://sketchfab.com/3d-models/f1f2e58973fd4851892fb39916540339
+    aqui: Wildstyle cinza, Wildstyle bege
+  Léonard_Doye Alias Leoskateman: Graffiti on a wall - Low Poly  https://sketchfab.com/3d-models/fb3d849c6de346079d338251533a84e6
+    aqui: Letras rosa em bloco
+  mechpil0t: Shibuya Graffiti  https://sketchfab.com/3d-models/75acd45b35ed4fae99896062a2c6d50e
+    aqui: Bolha laranja, Bolhas de prata, Bolha amarela, Bolhas azuis
+  Tonys_87: Wall streetart  https://sketchfab.com/3d-models/38ef07414b4e4f78b4493d46b1ef8c78
+    aqui: Geométrico cinza, Mecânico com monstrinho, Diabo vermelho e cinza, Letras em brasa
+  zhenkoest: Warszawa, plac Konstytucji, Graffiti  https://sketchfab.com/3d-models/f2bc89840aed4db3b6a53a931f764235
+    aqui: Bolha vermelha, Letras de ouro, Laranja no roxo, Oliva no laranja
+  zhenkoest: Gdansk, Shipyard, Graffity wall  https://sketchfab.com/3d-models/6635d7c4fe0849569c3af544fbc64912
+    aqui: Verde e roxo em degradê, Monstro de dentes, Bolha branca simples, Bolha azul e vinho, Letras brancas largas, Laranja riscado, Raio rosa, Pedra cinza, Cristal vinho, Letras de seta, Dourado e vinho, Azul e branco pontudo, Bolha água, Navio abstrato, Preto e laranja, Preto e branco em chamas, Bolha vermelha com estrelas, Azul de bolinhas, Preto no azul, Laranja forte, Prata larga, Letras com caveiras, Verde ácido, Âmbar, Olho, Cinza derretido, Fogo e água, Azul e coral, Azul e laranja, Bolha amarela derretida, Sinal com neon, Verde com fumaça, Verde fundo, Circuito, Verde e lilás, Foguetes, Pêssego, Mancha de cor, Azul com faíscas, Preto e água
+
+Pinturas prontas (CC0, domínio público): Art Institute of Chicago e Cleveland Museum of Art,
+  pelo conjunto Art Museums PD 440K (ELAN MITSUA Project, CC BY 4.0).
+
+  Cliff Walk at Pourville, Claude Monet  https://www.artic.edu/artworks/14620
+  Landscape with Wheelbarrow, Vincent van Gogh (Dutch, 1853–1890)  https://clevelandart.org/art/1958.30
+  Arlésiennes (Mistral), Paul Gauguin  https://www.artic.edu/artworks/19339
+  At Mouquin's, William James Glackens  https://www.artic.edu/artworks/15401
+  Wisdom, Henri de Toulouse-Lautrec  https://www.artic.edu/artworks/7599
+  Diana and Her Nymphs Departing for the Hunt, Peter Paul Rubens (Flemish, 1577–1640)  https://clevelandart.org/art/1959.190
+  Sir Thomas More, Hans Holbein the Younger (German, active England and Switzerland, 1497/98–1543)  https://clevelandart.org/art/1957.356
+  Adoration of the Magi, Titian (Italian, c. 1488–1576)  https://clevelandart.org/art/1957.150
+  Virgin and Child Adored by Saint Francis, Francesco Albani  https://www.artic.edu/artworks/15305
+  The Vision of Saint Francis, Lodovico Carracci  https://www.artic.edu/artworks/203330
+  Virgin and Child with Saint Jerome and Saint Catherine of Alexandria, Carolino da Viterbo (Italian)  https://clevelandart.org/art/1956.719
+  The Annunciation, autor desconhecido  https://clevelandart.org/art/1954.393
+  Christ in Majesty with the Virgin and St. John the Evangelist:  Single Leaf from a Book of Rules, Master of the Washington Coronation (Italian, active c. 1300–30)  https://clevelandart.org/art/1959.128
+  Single Miniature: The Nativity, Girolamo dai Libri (Italian, 1474–1555)  https://clevelandart.org/art/1953.281
+  The Flageolet Player, David Teniers the Younger  https://www.artic.edu/artworks/16417
+  Little Girl Pouting, Follower of Jean Baptiste Greuze  https://www.artic.edu/artworks/16373
+  Children Dancing, Le Nain (French)  https://clevelandart.org/art/1957.489
+  Vintage Scene, Le Nain (French)  https://clevelandart.org/art/1958.175.1
+  Landscape with Saint John on Patmos, Nicolas Poussin  https://www.artic.edu/artworks/5848
+  Ruins in a Rocky Landscape, Salvator Rosa (Italian, 1615–1673)  https://clevelandart.org/art/1958.472
+  The Dutch Whaling Fleet, Abraham Storck  https://www.artic.edu/artworks/111728
+  Fishing Boats in a Calm, Jan van de Cappelle  https://www.artic.edu/artworks/16343
+  Montclair, New Jersey, George Inness (American, 1825–1894)  https://clevelandart.org/art/1955.670
+  Cows in a Field, George Inness (American, 1825–1894)  https://clevelandart.org/art/1955.544
+  Sunny Autumn Day, George Inness (American, 1825–1894)  https://clevelandart.org/art/1956.578
+  Gray Day on the Esopus, Jasper F. Cropsey (American, 1823–1900)  https://clevelandart.org/art/1955.669
+  Mount Washington, Winslow Homer  https://www.artic.edu/artworks/75957
+  Mountain Landscape, Unknown artist  https://www.artic.edu/artworks/115889
+  Marshy Landscape, Unknown artist  https://www.artic.edu/artworks/114336
+  The White Bridge, John Henry Twachtman  https://www.artic.edu/artworks/25872
+  Marine, William Merritt Chase (American, 1849–1916)  https://clevelandart.org/art/1957.422
+  Still Life No. 15, Marsden Hartley  https://www.artic.edu/artworks/65930
+  Fish, Shepard Alonzo Mount  https://www.artic.edu/artworks/104082
+  Capture of El Canoy, El Paso, Kurz & Allison  https://www.artic.edu/artworks/193414
+  Gateway of the Great Teocallis, Uxmal, Frederick Catherwood (British, 1799–1854)  https://clevelandart.org/art/1958.104
+  Lake Suwa in Shinano Province (Shinshu Suwako), from the series "Thirty-six Views of Mount Fuji (Fugaku sanjurokkei)", Katsushika Hokusai  https://www.artic.edu/artworks/24798
+  The Hanging-Cloud Bridge at Mount Gyodo near Ashikaga (Ashikaga Gyodozan kumo no kakehashi), from the series "Unusual Views of Famous Bridges in Various Provinces (Shokoku meikyo kiran)", Katsushika Hokusai  https://www.artic.edu/artworks/149107
+  The Back of Mount Fuji Seen from Minobu River (Minobugawa Urafuji), from the series Thirty-Six Views of Mount Fuji (Fugaku sanjūrokkei), Katsushika Hokusai  https://www.artic.edu/artworks/86735
+  Moonlight on the Yodo River (Yodogawa), from the series "Snow, Moon and Flowers (Setsugekka)", Katsushika Hokusai  https://www.artic.edu/artworks/32271
+  Cherry Blossoms in Rain at the Sumida Embankment (Sumida zutsumi uchu no sakura), from the series "Famous Places in Edo (Edo meisho no uchi)", Utagawa Hiroshige  https://www.artic.edu/artworks/34380
+  Late Spring at Massaki (Massaki boshun no kei), from the series "Famous Views of the Eastern Capital (Toto meisho)", Utagawa Hiroshige  https://www.artic.edu/artworks/47818
+  Evening Shower at the Bank of Tadasu River (Tadasugawara no yudachi), from the series "Famous Places in Kyoto (Kyoto meisho no uchi)", Utagawa Hiroshige  https://www.artic.edu/artworks/74778
+  Misaka Pass in Kai Province (Kai Misakagoe), from the series "Thirty-six Views of Mount Fuji (Fuji sanjurokkei)", Utagawa Hiroshige  https://www.artic.edu/artworks/25362
+  Maple Trees at Mama, Tekona Shrine and Tsugi Bridge (Mama no momiji, Tekona no yashiro, Tsugihashi), from the series "One Hundred Famous Views of Edo (Meisho Edo hyakkei)", Utagawa Hiroshige  https://www.artic.edu/artworks/34133
+  Mariko: Famous Tea Shop (Mariko, meibutsu chamise), from the series "Fifty-three Stations of the Tokaido Road (Tokaido gojusan tsugi no uchi)," also known as the Hoeido Tokaido, Utagawa Hiroshige  https://www.artic.edu/artworks/25630
+  Okazaki: Yahagi Bridge (Okazaki, Yahagi no hashi), from the series "Fifty-three Stations of the Tokaido (Tokaido gojusan tsugi no uchi)," also known as the Hoeido Tokaido, Utagawa Hiroshige  https://www.artic.edu/artworks/18268
+  No. 19: Karuizawa, from the series "Sixty-nine Stations of the Kisokaido (Kisokaido rokujukyu tsugi no uchi)", Utagawa Hiroshige  https://www.artic.edu/artworks/11047
+  Daijin Shrine at Funabashi, Shimosa Province (Shimosa Funabashi Daijingu) from the series “One Hundred Famous Views in the Various Provinces (Shokoku meisho hyakkei)”, Utagawa Hiroshige II (Shigenobu)  https://www.artic.edu/artworks/196825
+  Fireworks at Ryogoku (Ryogoku hanabi), from the series "One Hundred Famous Views of Edo (Meisho Edo hyakkei)", Utagawa Hiroshige  https://www.artic.edu/artworks/25601
+  Two birds on maple branch, Utagawa Hiroshige  https://www.artic.edu/artworks/87047
+  Pheasant and chrysanthemums, Utagawa Hiroshige  https://www.artic.edu/artworks/26009
+  Chrysanthemums, Utagawa Hiroshige  https://www.artic.edu/artworks/47675
+  Pine tree and full moon, section of an untitled harimaze sheet, Utagawa Hiroshige  https://www.artic.edu/artworks/60512
+  Ships Entering Tenpozan Harbor (Tenpozan mansen nyushin no zu), from the series "Famous Places in Osaka: Fine Views of Mount Tenpo (Naniwa meisho Tenpozan shokei ichiran)", Yashima Gakutei  https://www.artic.edu/artworks/47481
+  The Naval Battle of Pungdo in Korea (Chosen Hoto kaisen no zu), Kobayashi Kiyochika  https://www.artic.edu/artworks/223513
+  Carp Ascending Falls, Kawanabe Kyôsai  https://www.artic.edu/artworks/81738
+  Crouching tiger, Utagawa Kunisada I (Toyokuni III)  https://www.artic.edu/artworks/23473
+  Two Fighting Lions, Isoda Koryusai  https://www.artic.edu/artworks/89075
+  Tsuchi-gumo, from the series "One Hundred No Dramas (Nogaku hyakuban)", Tsukioka Kôgyo  https://www.artic.edu/artworks/154696
+  The actor Sawamura Sojuro III as Ogishi Kurando, Tōshūsai Sharaku  https://www.artic.edu/artworks/86917
+  Osumi, a Tayu of the Tsuchiya in the Shinmachi Quarter in Osaka, Eishosai Choki  https://www.artic.edu/artworks/22496
+  True Drawing of a Newly Arrived Camel (Shinto rakuda shashin), Utagawa Yoshitoyo  https://www.artic.edu/artworks/32159
+  Morning Market at Nihon Bridge (Nihonbashi, asaichi), section of a sheet from the series "Cutouts of Famous Places in Edo (Harimaze Koto meisho)", Utagawa Hiroshige  https://www.artic.edu/artworks/60461
+  The Botanical Magazine or Flower Garden Displayed:  The Mountain Lake Lily, S. Curtis (British)  https://clevelandart.org/art/1955.146
+  The Botanical Magazine or Flower Garden Displayed:  White Cape - Coast Lily, Sydenham Edwards (British, 1768–1819)  https://clevelandart.org/art/1955.142
+  The Botanical Magazine or Flower Garden Displayed:  Stately Crinum, S. Curtis (British)  https://clevelandart.org/art/1955.147
+  The Botanical Magazine or Flower Garden Displayed:  Garden Hyacinth, Thomas Curtis (British, 1846–1920)  https://clevelandart.org/art/1955.143
+  The Botanical Magazine or Flower Garden Displayed:  Umbel-Flowering Bulb-Bearing Orange-Lily, Thomas Curtis (British, 1846–1920)  https://clevelandart.org/art/1955.144
+  Durga Slaying Mahisha, autor desconhecido  https://clevelandart.org/art/1955.667
+  Decorated Initial "Q" in Blue with Four Oak Leaves from a Manuscript, autor desconhecido  https://www.artic.edu/artworks/14710
 
 Letras das placas e grafites (SIL Open Font License e Apache 2.0, via Fontsource)
   Bebas Neue, Londrina Solid, Stardos Stencil, Rye, Cinzel, UnifrakturCook, Pirata One, Bungee,
@@ -34,4 +154,1100 @@ Letras das placas e grafites (SIL Open Font License e Apache 2.0, via Fontsource
 Programas dentro do Mapmaker: three.js (MIT) e meshoptimizer (MIT).
 
 Feito por mim (Claude): o editor, o cálculo da luz, paredes, colunas, cercas, toldos, placas,
-piscinas, escadas, telhados, o terreno, a chama animada e os roteiros da mesa.
+piscinas, escadas, telhados, o terreno, as peças brancas e as placas hexagonais de Próspero,
+a chama animada e os roteiros da mesa.
+
+
+Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e reunidos no Objaverse (Allen Institute for AI)
+  Mudanças em todos: malha simplificada, uma textura só com a sombra assada, tamanho acertado.
+
+  Licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)
+
+  3ddominator
+    Bathtub (aqui: Banheira com pés)  https://sketchfab.com/3d-models/3350f81025974c53808a2efd2b31d4fd
+  3dhdscan
+    Cardboard transport shipping box (aqui: Caixa de transporte)  https://sketchfab.com/3d-models/7ec06f3b181c47149d31b521b87ed799
+    Fountain with three putts, Brno Lužánky (aqui: Fonte com estátuas)  https://sketchfab.com/3d-models/430b9e5354484860b8b41505e9b63298
+    Girl With Amphora - Statue (aqui: Moça com ânfora)  https://sketchfab.com/3d-models/71edd9efc26548758924ec455ac4a197
+    Main gas shut-off valve (aqui: Armário de gás velho)  https://sketchfab.com/3d-models/c47c7182ae444548854a0d50e580a1d1
+    Stone vase 2 (aqui: Vaso de pedra)  https://sketchfab.com/3d-models/c3cf7f59e9bb4a0983b1249971d6de27
+    Tolerance Statue (aqui: Estátua sentada)  https://sketchfab.com/3d-models/b12d71ae2cab4b3eb6e76cb2dc11a7fd
+    Tombstone Familie Laurenz (aqui: Túmulo com estátua)  https://sketchfab.com/3d-models/805187f02f8e424cb11b4f7c3a63a1c3
+    Vase from the park in Konopiště chateau (aqui: Vaso em pedestal com musgo)  https://sketchfab.com/3d-models/5399495e7f1842ee9cd0987cc363854f
+  3dimentionalben
+    Modern  Sofa (aqui: Sofá branco grande)  https://sketchfab.com/3d-models/ac92f6e97eaa43c4ad6cb8f7c65ac43f
+    Modern Chair (aqui: Poltrona cubo branca)  https://sketchfab.com/3d-models/f91f386f3602463cb161437d3c42d3b7
+  3DMish
+    Pillow (aqui: Almofada branca)  https://sketchfab.com/3d-models/28cf19822d954753a9173ebc09f77cf3
+  3DScan4You.de
+    bunch of flowers with vase (aqui: Vaso de flores)  https://sketchfab.com/3d-models/a1ec7a2df65d4ff5972c30e79084ef5a
+  A18K
+    Old Chair (aqui: Poltrona verde)  https://sketchfab.com/3d-models/6e35f6fdf1264db4880049b802f18ea2
+  Abel Gamero
+    Japanese paper lantern (aqui: Lanterna de papel)  https://sketchfab.com/3d-models/4450069fee444ae0920aa5babd5d9239
+  AbsoluteMadLadd
+    mill tower (aqui: Torre com cata-vento)  https://sketchfab.com/3d-models/30deb775546f4059905c687933a32d1f
+  Addison Moyer
+    Ottoman Stool (aqui: Banquinho floral)  https://sketchfab.com/3d-models/26e2671772594732877ae567677dba12
+  Adrian Sheremet
+    Photorealistic Bush (aqui: Arbusto claro)  https://sketchfab.com/3d-models/8db54bf299954daa9ee29b233e923672
+  AERO3D
+    Solar Panel (aqui: Placa solar)  https://sketchfab.com/3d-models/8f094196d83e43fb9865df4c7501a930
+  afernandezdelara
+    Sofa Web (aqui: Chesterfield)  https://sketchfab.com/3d-models/0fe3264cdfa8482a83830450d05ae1f1
+  Agustín Hönnun
+    Kitchen Furniture | GAME ASSET | Agustin Honnun (aqui: Balcão com tampo claro)  https://sketchfab.com/3d-models/b2e4d4a7a6324e3d87f92f83ab3097dc
+    Mossy Water Fountain [FREE] | Agustin Honnun (aqui: Fonte com musgo)  https://sketchfab.com/3d-models/28fdbbf5c2784307b47465b86a40eb45
+    Old Towel Rail [FREE] (aqui: Toalheiro azul)  https://sketchfab.com/3d-models/e9992561269c4600b4ac09cd2f3e1ac6
+    Simple Book Shelf | [FREE] | Agustin Honnun (aqui: Estante com livros)  https://sketchfab.com/3d-models/51d928b33e5549898cc86cbdaf966d83
+    Towel Rail [Free] | Agustin Honnun (aqui: Toalheiro)  https://sketchfab.com/3d-models/3a0a70f412e14b0685848748e0828138
+  AHMED KCHIKICH
+    Console Table (aqui: Balcão alto)  https://sketchfab.com/3d-models/a0a0b26f64604e53b81002db4fc39de7
+    Office chair (aqui: Cadeira giratória azul)  https://sketchfab.com/3d-models/af2f07d06f6349158c1d24d87f5ceb95
+  Aki_Kato
+    Cage PBR (aqui: Caixa de cachorro)  https://sketchfab.com/3d-models/fff92680341948349cf60ae8d46a66cc
+  al0sral0
+    Matras (aqui: Colchão no chão)  https://sketchfab.com/3d-models/62392d7ff04e453fa2dfef12de8b8a41
+  alban
+    Gargoyle #3DST27 (aqui: Gárgula)  https://sketchfab.com/3d-models/2581387ab6454f1787e50d5909b325aa
+    Tulips bouquet (aqui: Tulipas)  https://sketchfab.com/3d-models/2bb621c42485443fa87e19badff916e4
+  Alben Tan
+    Sleeping Cat On The Bed 1 - 3D scan (aqui: Gato dormindo)  https://sketchfab.com/3d-models/ae07a741be6944e8ba5e2657069d3aaf
+  AleixoAlonso
+    Eumig Film Projector (aqui: Projetor de filme)  https://sketchfab.com/3d-models/151d8ee40b244a9b9666822ddeb08557
+    Gray L-Shaped Couch (aqui: Sofá cinza em L)  https://sketchfab.com/3d-models/f3a71dc05afb46f8a2fae64eba0acc64
+    Simple Bean Bag (aqui: Puff xadrez)  https://sketchfab.com/3d-models/64d111cec3d842f09cbb8c68b1e49c8d
+    Small Kitchen with Oven (aqui: Cozinha compacta com forno)  https://sketchfab.com/3d-models/e783d6d64f8c453ab534bdde715b210d
+  alen60303
+    Night market stall (aqui: Barraca de comida noturna)  https://sketchfab.com/3d-models/ffaabf87bb024b48b240909632e0b524
+  Alex
+    Wheelbarrow (aqui: Carrinho de mão)  https://sketchfab.com/3d-models/c0dcebcb0d4b47bd98df534334f4caf6
+  Alex Bes
+    Game Ready Japanese Small Vertical Neon Sign (aqui: Placa vertical japonesa)  https://sketchfab.com/3d-models/5849c107ecb7472bb1eef028f5b97f0d
+  alex.toporowicz
+    Creepy Lady Bust Statue Scan (aqui: Busto velado)  https://sketchfab.com/3d-models/780e3b32b5554bbc90a495b246221286
+  Alex_Zup
+    Cardboard boxes (aqui: Caixas de entrega)  https://sketchfab.com/3d-models/3e679f329a314583ab0cbb7caf33c163
+  Alexander Komendant (SashaRX)
+    Plastic Jerrycan (aqui: Bombona branca)  https://sketchfab.com/3d-models/071ee7fa1d4548aba415b0558a5379ed
+  Alexandr Zhilkin
+    Dieselpunk hovercraft (aqui: Moto flutuante a diesel)  https://sketchfab.com/3d-models/43fcdb424fe749ae8a576e9b29983d8a
+  alexdelker
+    239: Street Couch Pt.11 (aqui: Sofá de rua)  https://sketchfab.com/3d-models/c70a8f5e74ef433498900ff99f20cd5d
+    Day 124: Street Couch Pt.2 (aqui: Sofá do lixo)  https://sketchfab.com/3d-models/b00e0020610047bfbda69ca77530c9c4
+    Day 143: Street Couch Pt.4 (aqui: Sofá rasgado)  https://sketchfab.com/3d-models/8bbefe57330941c6904f4e4618756553
+  alexxx_xarchenko
+    Tent (aqui: Barraca azul)  https://sketchfab.com/3d-models/f6fef44f1e11487e8aec68123042cf03
+  aliyeredon
+    Realistic Palm Tree Model vol.1 (aqui: Palmeira)  https://sketchfab.com/3d-models/24bc514ac5e04e56a97fcb9b555aa67d
+    Realistic Tree Vol.1 (aqui: Árvore clara)  https://sketchfab.com/3d-models/b2379f57cc414663a4dda4e5261113f9
+    Realistic Tree Vol.2 (aqui: Árvore clara alta)  https://sketchfab.com/3d-models/736ac8ccedcb41288d81adafae44f4ad
+  Amiel Goco
+    Rusty Filing Cabinet (aqui: Arquivo enferrujado)  https://sketchfab.com/3d-models/619484b78fbe449ea5c0cdb68e8f2bd6
+  AmongModels
+    Bath (aqui: Banheira enferrujada)  https://sketchfab.com/3d-models/0ce49e1c745e40eda529a63f2781927a
+  andreas9343
+    Sci-fi cargo crate (aqui: Caixa de carga blindada)  https://sketchfab.com/3d-models/ac36898521304e51a8e305aa602f1f5b
+  andree
+    armchair (aqui: Poltrona concha)  https://sketchfab.com/3d-models/c6e26c415f484c24b844c95de2d4e9fe
+    Locker (aqui: Armário de vestiário)  https://sketchfab.com/3d-models/6ab96c76558f43a3b0e1442bc0065f68
+    Pallet (aqui: Palete claro)  https://sketchfab.com/3d-models/d30bd5cc3eeb4052904fd85988402868
+  Andrei V
+    Magnolia in a vase (aqui: Magnólias no vaso)  https://sketchfab.com/3d-models/647a28ca37a84e0bbc312d0b8044452d
+  Andres Piroso
+    Egyptian Throne (aqui: Trono do falcão)  https://sketchfab.com/3d-models/a40211c975cd4466ab8375145f3888cb
+  Anežka Hájková
+    White Towel (aqui: Toalha dobrada)  https://sketchfab.com/3d-models/35b76b90614d49a3aa92eeeb6afec60f
+  animanyarty
+    Motorcycle (aqui: Moto clássica azul)  https://sketchfab.com/3d-models/38404e2077ca4b209cd2f1db30541b94
+  Ankledot
+    Egyptian Cat Statue (aqui: Gato egípcio)  https://sketchfab.com/3d-models/02b0456362f9442da46d39fb34b3ee5b
+  AnnaBelle Fibonacci
+    Fireplace (aqui: Lareira escura entalhada)  https://sketchfab.com/3d-models/cdefddeef92940089d02bf3ee76fa9e5
+  anybody
+    Plant Pot Ivy (aqui: Vaso com hera)  https://sketchfab.com/3d-models/507dae90a1f541e0a3e2ccbee5abc333
+  Arestame
+    Maneki-neko ~ Asian lucky cat (aqui: Gato da sorte)  https://sketchfab.com/3d-models/9c1cd4d051bc419b8ce121f9cd2730ff
+  Arjun Perayil
+    Stack Of Old Books (aqui: Pilha de livros)  https://sketchfab.com/3d-models/c6ca6667fd7d4381bd184874dcf44075
+  Arkikon
+    Tent (aqui: Tenda de couro)  https://sketchfab.com/3d-models/441936f01497461cb226624da9a168db
+  ArneDC
+    Prinzsound SM8 - Weltron 2001 "Spaceball" Radio (aqui: Toca-fitas redondo)  https://sketchfab.com/3d-models/156a09f96e794e3aa7c3d85ee3a0c5d8
+  Arnold Konrad
+    Ornate Mirror (aqui: Espelho oval)  https://sketchfab.com/3d-models/68a8a9f27f6f4fb3b9d568bbb5db1086
+  Artem P
+    Simple Plastic Chair (aqui: Cadeira de plástico laranja)  https://sketchfab.com/3d-models/3f63a5ab46df4f78a5df646001a5fced
+    Simple Soviet Wooden Chair (aqui: Cadeira simples de madeira)  https://sketchfab.com/3d-models/30861044fa0d4d0b858cdc9eaa843af4
+    Toaster (aqui: Torradeira)  https://sketchfab.com/3d-models/0dd620043178479db6752ab103b1e04e
+  ARtemis 3D
+    Armchair (aqui: Poltrona rosa)  https://sketchfab.com/3d-models/26b063ece4f9486084a11142b5eec53a
+  Arts and Materials Lab
+    Chinese Lacquer Shanxi Console Table (aqui: Console com enfeites)  https://sketchfab.com/3d-models/fb09d8719c9b4f81ba5ca2244fcc7588
+  AtskaHeart
+    Grandma's TV (aqui: TV na mesinha)  https://sketchfab.com/3d-models/b2310e7e18dc4c11b5758804cfcc7dab
+  attben
+    potted_plant-1 (aqui: Folhagem no vaso)  https://sketchfab.com/3d-models/9c6eccd1a8eb434981317bf3e66ec2bb
+  aurelkillers1
+    hanging urinal (aqui: Mictório)  https://sketchfab.com/3d-models/21113af1b53b440fbb8d147efec07d14
+  Austin Beaulier
+    Jet motorcycle (aqui: Moto a jato)  https://sketchfab.com/3d-models/db6af99baeb34e54bc974f00161fb7e2
+  aya.albayati
+    Antique Lamp (aqui: Abajur de pé de madeira)  https://sketchfab.com/3d-models/c277c4d1742b4f118becbfefd325ce71
+  Ayouloo
+    Lantern (aqui: Lanterna de corrente)  https://sketchfab.com/3d-models/8031e8417b1446fcb2d944709a8e80a7
+  barism09
+    School Desk (aqui: Carteira com cadeira)  https://sketchfab.com/3d-models/a74180ee97bb4917b24cd48580663b44
+    Steampunk Lamp (aqui: Luminária de manômetro)  https://sketchfab.com/3d-models/3b09f679f7c9425d8dbab031bc088356
+  Batuhan13
+    Chinese Lantern (aqui: Lanterna chinesa)  https://sketchfab.com/3d-models/0fc4dbf7122141828c16bae9025ce47c
+    Generator Trailer (aqui: Gerador de reboque)  https://sketchfab.com/3d-models/c07a679eadb64c15b26cb063b8a736ae
+  Bazylonator
+    Japanese Torii gate Game Asset (aqui: Torii com corda)  https://sketchfab.com/3d-models/e12d2fa1b2b94928b8b87cb7787e2462
+  Berk Gedik
+    Abandoned Toilet Cabin (Low Poly) (aqui: Banheiro químico)  https://sketchfab.com/3d-models/8083b3d2134f4e98a34d891fa7915dcc
+    Cyberpunk Drone Concept Design (aqui: Drone)  https://sketchfab.com/3d-models/09e7406fc76248a2866209025588dad0
+    CyberPunk Laptop Concept Design (aqui: Notebook cyberpunk)  https://sketchfab.com/3d-models/fddc4e68cc6c498b88b19af1a05bd420
+    Old Tires - Dirt (Low Poly) (aqui: Pneus com lama)  https://sketchfab.com/3d-models/1929673829054c2b8085d743e652acab
+  Besart Ademi
+    Nana rug (aqui: Tapete bege)  https://sketchfab.com/3d-models/9b65e93a238b4f9c8e69b508bf0e4946
+    Nana rug 2.0 (aqui: Tapete vermelho)  https://sketchfab.com/3d-models/c534e6e5ceac4ce6bd68abdb8c5745c9
+  bilgehan.korkmaz
+    Floor Lamp (aqui: Abajur de pé)  https://sketchfab.com/3d-models/33eb258d9873435690254cfbb0ea46ec
+  BlackMike
+    Wooden barricade (aqui: Cavalete listrado)  https://sketchfab.com/3d-models/4de45fef6da2497c828ef76d195e9f7f
+  Blaž Mraz
+    Kitchen set (aqui: Cozinha completa creme)  https://sketchfab.com/3d-models/5b08596fac96400a93071791bb5cc93b
+  bledr
+    Bed (aqui: Cama de couro)  https://sketchfab.com/3d-models/e21e4188d2334babb7540fc75cfef22f
+  Blender3D
+    Basic Crate 2 (aqui: Caixa vermelha)  https://sketchfab.com/3d-models/e96b7cf6caf8431ea1e26a3d8ea0a5e6
+    RF Signal Generator (aqui: Gerador de sinal)  https://sketchfab.com/3d-models/87400f4b01674ace8abc57858a17a370
+    Simple Generator(Fixed) (aqui: Gerador com porta aberta)  https://sketchfab.com/3d-models/eda91f75faae470e8d6461e0e6fc86fa
+    Simple Lamp 2.0 (aqui: Abajur de porcelana)  https://sketchfab.com/3d-models/813f5aeef3f3430d947f3879c6941719
+    Simple Propane Tank 2 (aqui: Botijão amarelo)  https://sketchfab.com/3d-models/cde8b45c57094169a387f59a02a9cf85
+    Simple Short Crate (aqui: Caixote comprido)  https://sketchfab.com/3d-models/a2bf450ffba34be5a997b74d4bb7c8b6
+    Simple short crate 1.0 (aqui: Caixote coberto)  https://sketchfab.com/3d-models/779d9c67de104eb5a20544eb7400f16a
+    Simple Toilet Paper Holder (aqui: Porta-papel de chão)  https://sketchfab.com/3d-models/d8c3a8359cbb42238d16b0e29b840688
+    Simple Wall Shelf 2.0 (aqui: Prateleira de cano)  https://sketchfab.com/3d-models/c25c7fc819e844b1a4fe3d0174b50e8c
+  blenderboom
+    Beehive box (aqui: Colmeia)  https://sketchfab.com/3d-models/79e7f4b1d2db4e72bb51c804683da6bd
+  bobrik00
+    Windmill (aqui: Moinho de vento velho)  https://sketchfab.com/3d-models/2c54d1c79d27428aaea4d0909cae0635
+  Bohdan Lvov
+    Trash bags (aqui: Sacos e lata de lixo)  https://sketchfab.com/3d-models/cd134204748b4e28a9e3494638cc595f
+  bolinas
+    Korean Digital Kiosk (aqui: Totem digital)  https://sketchfab.com/3d-models/24484604208a4df7ac335fd056ca7365
+  BotondBencsik
+    WoodenBucketA (aqui: Tina de madeira)  https://sketchfab.com/3d-models/d0aad1c318e247ea856aa01325c863f7
+  boysichterman
+    Cargo Crate (aqui: Caixa de carga militar)  https://sketchfab.com/3d-models/19a32159a3d6443e95105f4f7cb51c39
+  bpcrews
+    Elizabeth's Food Stand (aqui: Barraca de madeira)  https://sketchfab.com/3d-models/2f5369d4ba6448f39ea02d90163b4afa
+  Brandon Westlake
+    Chocolate Beech Bookshelf (FREE) (aqui: Estante de nogueira)  https://sketchfab.com/3d-models/77f811c4953d4d9295c85ce8aa3fee7a
+    Greenhouse (FREE) (aqui: Estufa pequena)  https://sketchfab.com/3d-models/0a0fe027a28949fab36e14d25e3ccbcf
+    Marble Bathroom Sink (FREE) (aqui: Gabinete com mármore)  https://sketchfab.com/3d-models/0c183eb640234ab38bd64980458d65e3
+    Office Filing Cabinet (FREE) (aqui: Arquivo branco)  https://sketchfab.com/3d-models/cd6f9016db8644129af1b6026f9e46bd
+    Outdoor Wall Lamp (FREE) (aqui: Lanterna de parede)  https://sketchfab.com/3d-models/5ca3b4bdb3344824babb59ce9787573b
+    Retro Computer Setup (FREE) (aqui: Computador antigo)  https://sketchfab.com/3d-models/82eaf2047e0447a1bfea22482f1d1404
+  brunojoelsilva
+    Emergency Shower (aqui: Chuveiro de emergência)  https://sketchfab.com/3d-models/e288a651bd7c4f2d9c84c4c21d1b441c
+  bsichterman
+    Cryotube (aqui: Tubo de contenção)  https://sketchfab.com/3d-models/bd5d5a1fdbc7470fab575738d1741a3d
+  Caboose3d
+    BBQ Grills (aqui: Churrasqueiras)  https://sketchfab.com/3d-models/99f8e23e8d38459eb75a82d5092251af
+    Ice Freezer (aqui: Freezer de gelo)  https://sketchfab.com/3d-models/ef3e64b3f227470495fc836f1ff451e8
+    Newspaper Dispenser (aqui: Caixas de jornal)  https://sketchfab.com/3d-models/a523551bcaf84aa8bdf63150a629b6a2
+  Canary Games
+    #3 Chemistry Dangerous - 3December2019 (aqui: Experimento de química)  https://sketchfab.com/3d-models/6a6dcd9617d74a3c958399500ff8c9b7
+  cansuaydin
+    Rusty Motorbike (aqui: Moto enferrujada)  https://sketchfab.com/3d-models/2633c99a142a4f7eafbdfaa2328d9041
+  Carlos_ZM
+    Rusty gas stove (aqui: Fogão inox)  https://sketchfab.com/3d-models/e1372c9d42d34d78bf03d98b744cc147
+  Celena Ransil
+    Table Lamp Steampunk Industrial Light (aqui: Lâmpada steampunk)  https://sketchfab.com/3d-models/0010243e40244bb6a157417df028fd43
+  cerura vinula
+    morning accessories (aqui: Escova e cremes)  https://sketchfab.com/3d-models/249b018655d5490aa42cae25b3e0e5cc
+  chanmagomed
+    laundry basket (aqui: Cesto de roupa suja)  https://sketchfab.com/3d-models/2049ca95ca424b66a8e1948660c68b7e
+  CHooverShrimp
+    Old Broken Mirror (aqui: Espelho quebrado)  https://sketchfab.com/3d-models/b5de0c9e3d4d49e684bc26db39b12f07
+  ChopperManiac
+    Washbasin (aqui: Lavatório de madeira)  https://sketchfab.com/3d-models/bf6da7cb248d44eab09f79685fc204e4
+  chrisg4919
+    Dirty Old Tires (aqui: Pneus empilhados)  https://sketchfab.com/3d-models/3ac31ac8a2cf4b7187b4d1b95d2aeea0
+  Christina Lauridsen
+    PBR Case: Vintage Trunk (aqui: Baú de viagem)  https://sketchfab.com/3d-models/c5886815654844cd9d2abf91685e197b
+  Cihan Gurbuz
+    Metal Bucket (aqui: Balde azul)  https://sketchfab.com/3d-models/ca65bbda65534f3fb077951beee8ed3a
+  Cisco
+    Cyberpunk Desk (aqui: Mesa gamer)  https://sketchfab.com/3d-models/8bc4ca48b2e244ff8b5ba714a2ec1963
+  CommonSpence
+    Bar Stool (aqui: Banco de bar vermelho)  https://sketchfab.com/3d-models/518fe01989904bf48a4a04980bc578af
+  Connections XR
+    Bed (aqui: Cama de ferro)  https://sketchfab.com/3d-models/b0aa0259376b435fab6645365a7fbd87
+  Courvois
+    Hoop Retro Coffee Table Bundle (aqui: Mesa cápsula branca)  https://sketchfab.com/3d-models/8e14b9b16e3b4e5faf8f8a69a66733f5
+  curichenkow
+    Military Radio (aqui: Rádio militar)  https://sketchfab.com/3d-models/f5c8f0420f054b32a2e977fbcd248d84
+  Cyril43
+    Cupboard (aqui: Armário gigante)  https://sketchfab.com/3d-models/5f43962ea7a7495db35e656b78512436
+    Demon Skull (Textured) (aqui: Crânio de demônio)  https://sketchfab.com/3d-models/0d80a357e2a4422883c6dc4b6095b7d3
+  César Vonc
+    Porquerolles 1969 electric car (aqui: Carrinho elétrico)  https://sketchfab.com/3d-models/2ca5decca66646249633e73586925daf
+  DailyArt
+    European style dining cabinet (aqui: Buffet com abajur)  https://sketchfab.com/3d-models/c8717576f2244716b3abf321065f2b9a
+  Daniil Kulinich
+    Garbage Bin (aqui: Lixeira preta)  https://sketchfab.com/3d-models/9044ac8d545747e3959278fbe36fce8b
+  Daniyal Malik
+    Air Conditioner (aqui: Ar-condicionado de parede)  https://sketchfab.com/3d-models/777cbe0d26aa4f1588050419ec24f4e4
+  Darren McNerney 3D
+    Antique Dresser (aqui: Cômoda azul antiga)  https://sketchfab.com/3d-models/0a46621504c24197b5653608f474f73b
+    Antique Dresser (aqui: Cômoda verde aberta)  https://sketchfab.com/3d-models/14d2ad182af246b79ab6745f494900f5
+  DavidFalke
+    Vintage Wind Turbine - GameAsset - Free Download (aqui: Cata-vento enferrujado)  https://sketchfab.com/3d-models/3e0ca3c6fdf14badbb5750220e6ca7ee
+  deangothard
+    Generator (aqui: Gerador vermelho)  https://sketchfab.com/3d-models/f34ba6c159e04152ac1883caaca2ae18
+  Deepanshu
+    Bloodshed bathtub (aqui: Banheira ensanguentada)  https://sketchfab.com/3d-models/1d1c25a953354fc3996bf21826ea4566
+  Diego Clemente
+    RAMEN BOWL (aqui: Tigela de ramen)  https://sketchfab.com/3d-models/3d04380080ff4c269fe0ddd9b6924a3f
+  Digital_MHC
+    San Marco-A Coffee Table (aqui: Mesinha preta e dourada)  https://sketchfab.com/3d-models/5bee9a85ee62484ca4992cce11c1535b
+    Vasco-B Coffee Table (aqui: Mesa de centro dourada)  https://sketchfab.com/3d-models/58e2f2bc9b9b4d07b4aa20f4b6ccbc47
+  Dinesh Naidu
+    Oil barrel Textured Game assets (aqui: Barris de óleo)  https://sketchfab.com/3d-models/e82ab4d755884aeb8796372262509b9d
+  DJMaesen
+    Explosive Barrel (aqui: Barris explodidos)  https://sketchfab.com/3d-models/2f51b1704f2d4e5697805b1eff04ee57
+    Statue (aqui: Estátua de chacal)  https://sketchfab.com/3d-models/ecd586875a8845cebb74aa9ea11756ed
+  Dmitriy Korotkov
+    Cardboard Box (aqui: Caixa frágil)  https://sketchfab.com/3d-models/c4e96709c1c9469bace0dceec55ae608
+  Dmitriy Mitroshin
+    Locker Equipment (aqui: Armário de equipamento)  https://sketchfab.com/3d-models/fae22ece4d764979aafd614ebe09956d
+  Dmitry Schnein
+    Deer Skull - Photoscan (aqui: Crânio de cervo)  https://sketchfab.com/3d-models/ebd6e5b589cf41929f4748cdd27c5129
+  Doink
+    Hannya mask skull (aqui: Máscara hannya)  https://sketchfab.com/3d-models/efbce7b42cc14f389cb8b209eba0b6eb
+  DoniTodorov
+    Rusty Old Fridge (aqui: Geladeira azul descascada)  https://sketchfab.com/3d-models/3fa1ee3896144e989bdaf3b31070561b
+  donnichols
+    Old Bed (aqui: Cama antiga azul)  https://sketchfab.com/3d-models/210be84bcb5449f5a9f66a923c8ae307
+  DudleyLong
+    Necronomicon in display case (aqui: Livro proibido na vitrine)  https://sketchfab.com/3d-models/ed92a3aa751f43829445111793f85f6e
+  Ed Gonzalez-Tennant
+    State Forest Information Kiosk (aqui: Quadro de avisos)  https://sketchfab.com/3d-models/343bc200cc724290bd7a1d048064dbc1
+  edouard.angebault
+    Suspended armchair (aqui: Balanço de ovo preto)  https://sketchfab.com/3d-models/ef4e62f409a8478584fbc609aebc149a
+  Ehnri
+    Old coat rack (aqui: Cabideiro de parede)  https://sketchfab.com/3d-models/f7125e65dd004381aa3e9882ef74e963
+  Elasta Kristya
+    Shower (high poly) (aqui: Chuveiro cromado)  https://sketchfab.com/3d-models/9316544084ce4c83842c786a0f8585b5
+  Elin
+    Modern rocking chair (aqui: Cadeira onda)  https://sketchfab.com/3d-models/e727d7ae271446afabda3a91fae11739
+  ELIZION
+    Rusted metal shelf (aqui: Prateleira de ferro)  https://sketchfab.com/3d-models/b79b141b1eb74ce1bf7d0a23272d2846
+  Ellie
+    Game Prop: Mental Asylum Gurney (aqui: Mesa de manicômio)  https://sketchfab.com/3d-models/43736bb6a0b64fe8a824542bdbace6bc
+  elsarttt
+    Coffee Dispenser (aqui: Máquina de café antiga)  https://sketchfab.com/3d-models/aa82baf218104070a932dee9a1db61ce
+  epilogueronin
+    Cryopod (aqui: Cápsula criogênica)  https://sketchfab.com/3d-models/b24a4d1c4d93489ba5ced1a45d5cfa12
+  equinn1
+    Finished Desk project (aqui: Mesa de bruxa)  https://sketchfab.com/3d-models/1d4ea406dc6c4f14b53981660aa72df4
+  Erroratten
+    Cactus | Pack (aqui: Cactos)  https://sketchfab.com/3d-models/588596f1601d48e6ad4cb24b31c3f33c
+  euanford12321
+    Kitchen Counter (aqui: Balcão com pia)  https://sketchfab.com/3d-models/e46deaab889548948a31e4264de61e5a
+    Worn Leather Office Chair (aqui: Cadeira de capitão)  https://sketchfab.com/3d-models/003b00c7cdd348888296b85c40275a50
+  eucocker
+    Bedside table 2 (aqui: Criado-mudo torneado)  https://sketchfab.com/3d-models/915fffa0a7d943d0980c835784340c77
+  Eugen S.
+    An old refrigerator and a wooden crate (aqui: Geladeira enferrujada)  https://sketchfab.com/3d-models/9664f9f194ae4256a64ab168f74f8b9b
+  Evan Petrov
+    Autopsy Lab - Assets (aqui: Mesa de autópsia)  https://sketchfab.com/3d-models/5ceaaa4482a84774b9922366cfb228e7
+  evolveduk
+    bamboo (aqui: Bambu)  https://sketchfab.com/3d-models/a02bf0e3ffe44617ad49daf3cd94fe59
+    Banana Plant (aqui: Bananeira)  https://sketchfab.com/3d-models/85695b82c7ba4b3497a663616cc3bf25
+  EXHALE
+    Dumpster (CyberPunk) Game Assets (aqui: Caçamba pichada)  https://sketchfab.com/3d-models/b0d0304c927b450d904163fa43978519
+  Fabian van Dorst
+    Johnny's Beer (aqui: Garrafas de cerveja)  https://sketchfab.com/3d-models/d38460faf7c541668fa086eaa4d0b613
+  Faheem Yusuf
+    Victorian Desk Lamp (aqui: Abajur de banqueiro)  https://sketchfab.com/3d-models/11bcb1c2e9264457814bcfdca6860ad8
+  Fenik
+    nightstand (aqui: Criado-mudo claro)  https://sketchfab.com/3d-models/415990b9b8d7434099682efbc9993132
+  ferofluid
+    Small Minimalist Table (aqui: Mesinha cápsula)  https://sketchfab.com/3d-models/f27cf27533fd40d18af35f089267eb87
+  filthycent
+    bunk bed (aqui: Beliche de ferro)  https://sketchfab.com/3d-models/ea60847abaaf4662b5f7c75b44f3ce9d
+  FlukierJupiter
+    Wagon (aqui: Carroça)  https://sketchfab.com/3d-models/f491eb62aaa24fdeb6dc52a1aab54d0c
+    Wooden Bed (aqui: Cama de madeira clara)  https://sketchfab.com/3d-models/d87c066434b44927b6e864ee354d4f46
+    Wooden Bucket (aqui: Balde de poço)  https://sketchfab.com/3d-models/68d83e2d634940f594df30998aba652c
+  Francesco Coldesina
+    Caminetto (aqui: Lareira de pedra clara)  https://sketchfab.com/3d-models/7faeeb07b170406692befc0065790fa9
+    Double Bed (aqui: Beliche de madeira)  https://sketchfab.com/3d-models/c505ffffc1524865ba63af837346f1f7
+    Gas Stove (aqui: Fogão industrial preto)  https://sketchfab.com/3d-models/9a4b89d7ff5c482dae835df596fdcc2f
+    Gazebo (aqui: Cobertura de madeira com trepadeira)  https://sketchfab.com/3d-models/7a5133a271dc4b90a8e24ad315eeef31
+    Lotta tra Como (aqui: Buffet de mármore)  https://sketchfab.com/3d-models/2554c38364d0432dba69bf721fb14e5e
+    Modern Chair (aqui: Cadeira de madeira curvada)  https://sketchfab.com/3d-models/4f3186bc87484158910a961341e875cb
+    Old Armchair Textures Comparison (aqui: Poltrona de couro com capitonê)  https://sketchfab.com/3d-models/339ac3a31db046648463f5b5b852ad3e
+    Restaurant Table (aqui: Mesa de cantina posta)  https://sketchfab.com/3d-models/7095ad6338ec49ab86f026c5aabd1a2e
+    Typewriter (aqui: Máquina de escrever)  https://sketchfab.com/3d-models/f8339a2f7ea849b8afbebb76a40e1759
+    Water Tank (aqui: Tanque de água com grade)  https://sketchfab.com/3d-models/a221c6525dc24dd89cf86a2967d65148
+  Fred Drabble
+    realistic leather sofa (aqui: Sofá de lanchonete)  https://sketchfab.com/3d-models/3ae5d56740584b64a3b03e0a2ed3209e
+  Fredrik Johansen
+    Dusty old piano (aqui: Piano preto com banco)  https://sketchfab.com/3d-models/abdb095ac525489a92236227f72631c4
+  Freepoly.org
+    Picture Frame (aqui: Porta-retratos)  https://sketchfab.com/3d-models/a94047d9c35a4db98e5737e47a61ffb5
+  fuinur
+    Flower pot with succulent plants (aqui: Suculenta no barro)  https://sketchfab.com/3d-models/acce0c2e1e5b4986b4ff18198eb90e3e
+  furnny
+    Vitra Eames Plastic Chair (aqui: Cadeira concha branca)  https://sketchfab.com/3d-models/0a45955e2328459d95f403cb00c08b3a
+  futaba@blender
+    Retro-style Desk Fan (aqui: Ventilador de mesa)  https://sketchfab.com/3d-models/79bb384f2ed545a5ae8c2b9cfa06cd8f
+  gallacs
+    Old western bar (aqui: Balcão de saloon)  https://sketchfab.com/3d-models/92bbdbca832a49d793df3d0448938091
+  GameDev Nick
+    Old Kitchen Cabinets (aqui: Balcão enferrujado)  https://sketchfab.com/3d-models/48b931482fe9489ab222ffbda838b753
+    Old Kitchen Shelf (aqui: Prateleira de cozinha)  https://sketchfab.com/3d-models/5da9ec510dfe453b8504e5fd206b062c
+    Old Rusted Bucket v3 (aqui: Balde enferrujado)  https://sketchfab.com/3d-models/ca0755cc9e2d4dfd920e51b6ca9e1243
+    Portable Gas Camping Stove (aqui: Fogareiro a gás)  https://sketchfab.com/3d-models/4737490cbb4845c48ce6643ac3ddba86
+  Gamefruit
+    Gas Bottles Set (aqui: Botijões de gás)  https://sketchfab.com/3d-models/d671d93577b546b3bc8eda586ee75b31
+  gamewarming
+    Bread group - 3 Photoscaned breads (aqui: Pães)  https://sketchfab.com/3d-models/1b4d051f24b84b65b0f3343006bf0710
+  ganic30
+    Kitchen Cabinet 1 (aqui: Cozinha completa branca)  https://sketchfab.com/3d-models/bc547563aace4159bb24a5ddb30823d9
+  gav.grant
+    Server Cabinet test - Argos (aqui: Rack de servidores)  https://sketchfab.com/3d-models/5532b05f53504abeb8fb8646a6a68e16
+  Geoffrey Marchal
+    Altarpiece from Orebygard (aqui: Retábulo de igreja)  https://sketchfab.com/3d-models/a85e11b1bd384b9e89a61ce9bcb44e59
+    Chest of drawers "Régence" (aqui: Cômoda rococó com relógio)  https://sketchfab.com/3d-models/f9e872e24e8948c8a3462806b684a9d8
+  Geraldo Pratama Wahyu Teddy
+    Japanese Tea Table (aqui: Mesa de chá)  https://sketchfab.com/3d-models/c59fbfc80a7f4cc7b691934359eb4b9e
+    Shoji Screen (aqui: Biombo florido)  https://sketchfab.com/3d-models/d3dec406af444af7b5025134005a9696
+  gerardusnl0
+    Country style chair (aqui: Cadeira branca de campo)  https://sketchfab.com/3d-models/d601c2907f114376bf9826272d686e81
+  getsomatic
+    urinal (aqui: Mictório velho)  https://sketchfab.com/3d-models/cf26e1f9a7724b7ea449d27921f25cb5
+  Geug
+    Vintage Coffee Table 70s Freebie (aqui: Mesa de centro anos 70)  https://sketchfab.com/3d-models/7f01f957be40484e88d3e62ad745f216
+  giga
+    Blender (aqui: Liquidificador)  https://sketchfab.com/3d-models/28a203c1ca3c41ca8a45ae79b0d8509e
+  Gleg3002
+    trash can (aqui: Caçamba de lixo)  https://sketchfab.com/3d-models/33dbd28d8f894f1091e7a4112ee20e3b
+  Glen Ortiz
+    Garbage Bin (aqui: Lixeiras de reciclagem)  https://sketchfab.com/3d-models/fba6b5a8afdd4eb0a43be29aabceb3d6
+  Glowbox 3D
+    Dryer (aqui: Secadora)  https://sketchfab.com/3d-models/ea0080f2433b41578145944a3d0b350c
+    Old Well (aqui: Poço)  https://sketchfab.com/3d-models/7fa29793eff14a7587ee0af15446a675
+    Refrigerator - Grey Polished Metal (aqui: Geladeira cinza)  https://sketchfab.com/3d-models/2071bda681b642218b6829b82e4fd93b
+  golddog
+    Old Fridge (aqui: Geladeira retrô branca)  https://sketchfab.com/3d-models/68d69bbf7a454a09a2536ac0762532f3
+  gorzi
+    Rusty Cash box (aqui: Caixa de dinheiro)  https://sketchfab.com/3d-models/4af08e1e8f594444ad79765332f299bb
+  gozdemrl
+    School Cabinet (Damaged) (aqui: Armário arrombado)  https://sketchfab.com/3d-models/81eed9f7c9194fa4ab7ceadc6171dbda
+    Torii Gong (aqui: Gongo)  https://sketchfab.com/3d-models/c87290b1f8af409ba8bb1652b4de063c
+  grafi
+    Pail Bucket Plastic 3D Scan (aqui: Balde de plástico)  https://sketchfab.com/3d-models/53e3310475974512b39dc46f3a3d7dd5
+  Graham
+    Victorian Armchair (aqui: Poltrona vitoriana)  https://sketchfab.com/3d-models/8ab8caf90a0b4d47ac2dc7911febfa66
+  Gravity Jack
+    Damaged Leather Recliner (aqui: Poltrona podre)  https://sketchfab.com/3d-models/32df7385c866435497f5a01954422429
+  GreenG
+    Bed with lamp (aqui: Cama de casal com abajur)  https://sketchfab.com/3d-models/b9b6f7dce9df4d719acc37b5e05a3ea3
+    Sofa (aqui: Sofá verde em L)  https://sketchfab.com/3d-models/c7a0c35f4f0b49f8b4fea273f9014001
+  Greg.T.Finnie
+    IKEA HEMNES Coffee Table (aqui: Mesa de centro branca)  https://sketchfab.com/3d-models/fbe0fc06b6d947348d89acb00c99ab68
+  GrillPork
+    Kitchen Cabinet with Sink (aqui: Pia com armário)  https://sketchfab.com/3d-models/a6792027730c4ac6bf13accc31f717f8
+  GroundZer0
+    same sink but less sanitary (aqui: Pia ensanguentada)  https://sketchfab.com/3d-models/493b70a6177d4a1385b6b0ce041a93b0
+  guillaume.p
+    Rusty container (aqui: Contêiner enferrujado)  https://sketchfab.com/3d-models/56a76ba412ee48dd93876f319a2a08a5
+  Gunnar Correa
+    Hospital Stretcher (aqui: Maca com corpo coberto)  https://sketchfab.com/3d-models/a74239ec0dfe454a906c339071855d87
+  Harri Snellman
+    Solar Panel (aqui: Placa solar no suporte)  https://sketchfab.com/3d-models/83483a66f8974d7e8f2e7bbde518d606
+  HASSAN
+    Bedside Table (aqui: Mesinha enferrujada)  https://sketchfab.com/3d-models/c2886b535b2c432c81b937db872e0dc6
+    metal Cupboard (aqui: Armário de chapa)  https://sketchfab.com/3d-models/77631f1bda2949929479752e64b251f9
+    Metal Desk (aqui: Mesa de aço verde)  https://sketchfab.com/3d-models/d7585fb0086748808ee0a8ed0803efdb
+    old cupboard (aqui: Guarda-louça velho)  https://sketchfab.com/3d-models/5e4cc0f33e584e4791a0b66537ad1a9b
+  hectopod
+    366 Armchair (aqui: Poltrona de madeira clara)  https://sketchfab.com/3d-models/97e53f749df14e8c9de7a22bf99be753
+  Heliona
+    Ceiling Light (aqui: Plafon de LED)  https://sketchfab.com/3d-models/3e65cebe43b144ca802101d482b9c193
+    Curtains (aqui: Cortina cinza)  https://sketchfab.com/3d-models/a83e1baf822a4442b0f50ed70d449198
+    Kitchen Sink (aqui: Tanque de concreto)  https://sketchfab.com/3d-models/d4044684be3a45d2b8b81dbcb83847fa
+    Shower Cabin (aqui: Box de vidro)  https://sketchfab.com/3d-models/e2c6a8dd490e4e4398378e1f6c9121a8
+  Hentoony
+    SciFi-ish Bed (aqui: Cama de alojamento)  https://sketchfab.com/3d-models/c9ae86a51a7a4b688c67ef82f2e736bb
+  hexabear2020
+    HexaBerry Soda Cans (aqui: Latinhas coloridas)  https://sketchfab.com/3d-models/96aa6a20264848ab9c5be2478594ec44
+  Hialda Alpizar (Dahlia3D)
+    Succulent Arrangement (aqui: Arranjo de suculentas)  https://sketchfab.com/3d-models/4748b5fc091b48ea834d37678851a27c
+  HippoStance
+    Ammo Reloading Workbench (aqui: Bancada de munição)  https://sketchfab.com/3d-models/c9a5d6603725459fa76924d3d4f61844
+    Bathtub with Shower (aqui: Banheira com cortina)  https://sketchfab.com/3d-models/22e187363dd14bc3a3e1b4611830236a
+    Dish Rack with Dishes (aqui: Escorredor com louça)  https://sketchfab.com/3d-models/ce69014964624fbb808a028e5c55d88b
+    Sink and Toilet Plungers (aqui: Desentupidores)  https://sketchfab.com/3d-models/800005a3ee634943b4f4d39ff63d6385
+    Toiletries (aqui: Produtos de higiene)  https://sketchfab.com/3d-models/f00fd952b5c640a1babf70cce5312d79
+  Historiska
+    Vase from the Late Bronze Age (aqui: Vaso rachado)  https://sketchfab.com/3d-models/5d38b2b9f66345f7afc1f94920473b04
+  Holydust
+    Trash can (aqui: Lixeira de rodinhas)  https://sketchfab.com/3d-models/576e6bcadb764bb5ad91bf48d93a95a5
+  Idmental
+    Robot Dog [ 4K/Rigged/Asset ] (aqui: Cão robô)  https://sketchfab.com/3d-models/01ff1eb227e34b77817ef2a2b8405bd2
+  iedalton
+    Office Chair (Well Used) (aqui: Cadeira giratória velha)  https://sketchfab.com/3d-models/29c10eb4b62e464caae5d62ac7dd19f8
+  ilyafom1
+    nightstand (aqui: Criado-mudo aberto)  https://sketchfab.com/3d-models/ac166ce0807345a385b051b06f7960f1
+  Interiors3D
+    PBCJ00 (aqui: Cômoda branca)  https://sketchfab.com/3d-models/a8c06fd4d1a34c60ad37db4a487507c3
+  Irina Kats
+    windmill (aqui: Moinho de pedra clara)  https://sketchfab.com/3d-models/af23be55dfac4a8d9a4e9792ba8a0811
+  Irina.Tuchna
+    Old frying pan (aqui: Frigideira de ferro)  https://sketchfab.com/3d-models/a976c9fadff94869919f4210b887586f
+  isdragonalex
+    Cyberpunk Bed & furniture (aqui: Quarto futurista)  https://sketchfab.com/3d-models/3e985b063a4340ef945333350a041045
+  Ivo
+    High-poly Modern Wood Chair (aqui: Cadeira escandinava)  https://sketchfab.com/3d-models/0ad70af21c984719a6120003792ef056
+  ixMkc1
+    Old Air Conditioner (aqui: Ar-condicionado de janela)  https://sketchfab.com/3d-models/dd16906812c243efb345fb9953cd084b
+  Jack Kelly
+    3December 2020 - Chopping Board (aqui: Tábua com legumes)  https://sketchfab.com/3d-models/445869b3117349adaed1639cf201cb65
+  Jackmcm
+    Japanese Neon Street Sign (aqui: Neon japonês vertical)  https://sketchfab.com/3d-models/c91524e74c8c463ca3ddf71bc73911db
+  Jacques C. Valentin
+    Vintage Thermaster Cooler Final (aqui: Caixa térmica velha)  https://sketchfab.com/3d-models/73003fb25c814ff286048608b65eacfe
+  Jainesh Pathak
+    Dining Table Set (aqui: Mesa com seis cadeiras)  https://sketchfab.com/3d-models/5847113c458f4a2483aedd663376c7de
+  Jakoza
+    King Floor Bed (aqui: Cama baixa redonda)  https://sketchfab.com/3d-models/6ee7831cc521471384191baea365e211
+  James
+    Lua Jack-o'-Lantern Collection #3DST23 (aqui: Abóboras acesas)  https://sketchfab.com/3d-models/8117230091bb464b97898cfb1d0d3c03
+    Window Blinds (aqui: Persiana)  https://sketchfab.com/3d-models/883b037fccfd48d1910e1c1b799381c5
+  James Penman
+    Old Medicine Cabinet (aqui: Armário de remédios)  https://sketchfab.com/3d-models/9a092f5d0f3a4373a21fe30bafbe5488
+  James.Moore
+    Round Table (aqui: Mesa redonda rústica)  https://sketchfab.com/3d-models/54102629bec34474aca394044e18a231
+  Jamie McFarlane
+    Victorian Coffee Table (aqui: Mesa de centro vitoriana)  https://sketchfab.com/3d-models/ad38ff95b713412080992a48eab50899
+    Victorian Dining Chair (aqui: Cadeira alta vermelha)  https://sketchfab.com/3d-models/0b1cc9e5688c4c5e9f4cd2f5e7d0fa15
+    Victorian Dressing Table (aqui: Penteadeira)  https://sketchfab.com/3d-models/b11f7fc61a3b48e784aed7c8afa8115c
+    Victorian Lounge Sofa (aqui: Chaise vitoriana)  https://sketchfab.com/3d-models/c7b7999b5c3d425bae23e74b669e97d6
+    Victorian Two Seat Sofa (aqui: Namoradeira azul)  https://sketchfab.com/3d-models/e12fbec651a84a1b9263f6c02e78c741
+  Janis Zeps
+    Steampunk Hot Air Balloon (aqui: Balão de ar)  https://sketchfab.com/3d-models/682141ef5e4f40e5b0608f835de49c63
+  Javier Martín Hidalgo
+    Wood Wardrobe (aqui: Guarda-roupa de madeira)  https://sketchfab.com/3d-models/8d2a40bb2f3940d3a8d050391327a2de
+  Jay Mandal
+    Old Locker (aqui: Armário militar)  https://sketchfab.com/3d-models/9797ff34c99a43be86d27868b3f9cb6d
+  JesusFong-kee
+    Cabinet (aqui: Armarinho de parede)  https://sketchfab.com/3d-models/9e3c504d96324b6584c7dde5ac9959d1
+  jimbogies
+    Corner Bookcase Cabinet (aqui: Estante de canto)  https://sketchfab.com/3d-models/c75bc71a5039440aa38f106e4086bd4e
+  JJ Chalupnik
+    Workbench (aqui: Bancada de oficina)  https://sketchfab.com/3d-models/9634d6a81a494925a909512c8048f446
+  JmCVoyager
+    Unseen: Bathroom Sink (aqui: Pia de parede)  https://sketchfab.com/3d-models/6f5a66deecf348c1a6ebed0ce38b810d
+    Unseen: Fancy Bed (aqui: Cama com dossel)  https://sketchfab.com/3d-models/a5c57702f2984cec8e6bc0cfdfa91026
+    Unseen: Fancy Mirror (aqui: Espelho barroco)  https://sketchfab.com/3d-models/fb67431f304c464fb47904e94c3a3a50
+  John Doe
+    Barbed Wire Fence (aqui: Tela com arame farpado)  https://sketchfab.com/3d-models/f1c1c8e8052a41b7aa10e4a60fa0bcb9
+  Johnathon Goswick
+    Ammo Boxes (aqui: Caixas militares empilhadas)  https://sketchfab.com/3d-models/c7a5d1b05fe74eb4822b60ab34cd4dfc
+  Jonathan Baker
+    Cryo Chamber (aqui: Câmara de sono)  https://sketchfab.com/3d-models/9e5f9778711d4a1192419c1250707179
+  JonnyMANSON
+    Scifi Motorcycle Project_MX (aqui: Moto futurista)  https://sketchfab.com/3d-models/689d42690adf436fa781aee367d533e3
+  joshtmc
+    Arcade Cabinet (aqui: Fliperama)  https://sketchfab.com/3d-models/b0cf90709d634eee9b104bd6cb13cb1d
+  jQueary
+    Game Ready American 50s Style Retro Sofa (aqui: Sofá preto cromado)  https://sketchfab.com/3d-models/d2fdfa286d6c4eda9c9358c9bdb09354
+    Game Ready Cocktails Neon Sign (aqui: Letreiro de coquetéis)  https://sketchfab.com/3d-models/1698da3aa0c94ac2bdbc0f38ad178e04
+    Game Ready Sci-Fi Crate Pile (aqui: Caixas azuis empilhadas)  https://sketchfab.com/3d-models/ab68b62f284d4d91ab19449da793c1cc
+    Modern Table (aqui: Mesa de madeira curvada)  https://sketchfab.com/3d-models/cc139f480bf94fdf94ea86e847254b93
+  jtressle
+    Habit Cheeseburger (aqui: Lanche)  https://sketchfab.com/3d-models/08aa1eecd4b94ca795c2124035f693d2
+  Juan Carlos
+    Mirror in recycled wood. (aqui: Espelho de madeira)  https://sketchfab.com/3d-models/d85091d6801a46d2ae1654c0ba8f8af3
+  JuanG3D
+    Sink (aqui: Pia de coluna)  https://sketchfab.com/3d-models/901084912a1b41758dc8b892b25ac46d
+  juice_over_alcohol
+    Japanese Korean Chinese High School Desk Chair (aqui: Carteira de escola)  https://sketchfab.com/3d-models/fedd5874a0a049b9b8a3b8fb44701362
+  juicymalina
+    Sci-fi crate (aqui: Caixa blindada)  https://sketchfab.com/3d-models/037d2624e22f4fb4b7066676c6321903
+  K
+    Old Japanese Lamp : Andon (aqui: Luminária de papel)  https://sketchfab.com/3d-models/0f5cff9fb78b4657b26ddefff4e10fcf
+  Kairomitsu
+    Market Stall (aqui: Barraca de lanternas)  https://sketchfab.com/3d-models/ff6c0680a17e40989043a503c86e3f33
+  Karlos
+    Gaming Chair [FREE DOWNLOAD] (aqui: Cadeira gamer)  https://sketchfab.com/3d-models/bcb13eb7ef9e4c3c9499aacff6c79757
+  karlwirbelwind
+    [CC0] Newspaper Stack - Ready to Unity HDRP (aqui: Pilhas de jornal)  https://sketchfab.com/3d-models/c4311a0b918643af97904e10c7a34efc
+  katykate
+    Trash Can 02 (aqui: Lata de lixo aberta)  https://sketchfab.com/3d-models/a4ca1a1764e841cc9ce9259e699aebd9
+  Kayla Hill
+    Arcane Spellbook (aqui: Grimório)  https://sketchfab.com/3d-models/d3be15f30054493ab2bf5490426467b2
+  Kevin.Popescu
+    Medieval Chandelier (aqui: Lustre medieval)  https://sketchfab.com/3d-models/dd8b8bd637b5420badb323d5ec82a948
+  khanhnguyen1189
+    Bed (aqui: Cama com colcha listrada)  https://sketchfab.com/3d-models/403c4a48e5ea4a9fbbb9a096d90973af
+    Modern Table (aqui: Mesa clara com cadeiras)  https://sketchfab.com/3d-models/3ea632120d76443f830912cb84976b1e
+  Kidney_02
+    An industrial laundry machine (aqui: Tonel de lavar)  https://sketchfab.com/3d-models/3492c225c9074fbb955ae4f87eb74ec0
+    Half Life 2 inspired laundry machine 2 (aqui: Máquina de lavar podre)  https://sketchfab.com/3d-models/8f95c1cd0c7f4a30b26f0704903a606f
+    HL2 inspired Display Cooler (aqui: Balcão refrigerado velho)  https://sketchfab.com/3d-models/e15d0e48656f4bd8a0efe7fedffd24b4
+  KIFIR
+    Sink (aqui: Gabinete enferrujado)  https://sketchfab.com/3d-models/29eae075fd384a03aa0e4cb06d9794df
+  kimlong070809
+    LAVABO WC 02 (aqui: Lavatório duplo com espelho)  https://sketchfab.com/3d-models/f2b54fa63eb24203a52fd9fdee833723
+    LAVABO WC 04 (aqui: Lavatório com espelho redondo)  https://sketchfab.com/3d-models/fe86f71fab284dceb778d8a85268a461
+  Kirhl
+    Wooden chair (aqui: Trono vermelho)  https://sketchfab.com/3d-models/72b2c9d23bbd4ae4b63d4537c0c5b28d
+  Kirill Chechin
+    Hedge / green fence (aqui: Cerca viva)  https://sketchfab.com/3d-models/617f53a453ff4eb3be95d0e5bbe6a882
+  Kless Gyzen
+    Outdoor Hanging Lounge Chair (aqui: Balanço de ovo branco)  https://sketchfab.com/3d-models/ed88609057db40bf94a5b79ff6485410
+  krambulini
+    PE-77-D Generator (aqui: Motor gerador antigo)  https://sketchfab.com/3d-models/05cb0187751541f195d8b7cf3c4736ef
+  Krystian Zem
+    A Wooden Crate (aqui: Caixote quebrado)  https://sketchfab.com/3d-models/4ae035ea89ea40bbaa82403b9c36afab
+  Kwon_Hyuk
+    pallet truck (aqui: Paleteira)  https://sketchfab.com/3d-models/0419ee072fa4427aaadc2afbcae2894d
+  laanita
+    Potted Plant (aqui: Muda no vaso)  https://sketchfab.com/3d-models/83986836419445edb3e507b9eb0c786b
+  Larry3d
+    Hospital Bed (aqui: Estrado de hospital)  https://sketchfab.com/3d-models/04eec268506d45a192f70aea01b8d292
+  Lassi Kaukonen
+    Rocking horse with wheels (aqui: Cavalinho de brinquedo)  https://sketchfab.com/3d-models/d8392ee7df8a4d16a50c0c87dba62d7c
+  LaVADraGoN
+    Basic Sci-Fi Crate (aqui: Caixa futurista amarela)  https://sketchfab.com/3d-models/042201dac61041fabb88f483368daa3f
+  Lee Alex Johansson
+    Weathered Workstation (aqui: Estação de trabalho velha)  https://sketchfab.com/3d-models/dc877404be0445f0a855e37f2747794a
+  Leon_dp
+    Three candles and a golden candlestick (aqui: Velas no prato)  https://sketchfab.com/3d-models/9d46daabbefe4b4eab74d9da349dd015
+  LeviWalker1999
+    Japanese shrine - Bridge (aqui: Ponte vermelha)  https://sketchfab.com/3d-models/9438c757827c4f2e9652c15e7f601d96
+    Japanese shrine - Bridge 2 (improved) (aqui: Ponte com luzinhas)  https://sketchfab.com/3d-models/4636b598dfb64391b6fe2810863b15c1
+  Libau Media
+    BMW inspired 1930s Saloon car (aqui: Carro anos 30)  https://sketchfab.com/3d-models/879bf49adce84d8293905aef30a5383f
+  Liz Edwards
+    Backpack (aqui: Mochila militar)  https://sketchfab.com/3d-models/94f5ad3433c54aa788cd0d65463027aa
+  Lobke Van Gheluwe
+    Vintage Telephone -  Paramount Classics (aqui: Telefone antigo)  https://sketchfab.com/3d-models/44a79d5b8dc649189179d3744768c0b8
+  Logotyp
+    arcade machine (aqui: Fliperama neon)  https://sketchfab.com/3d-models/a914bf3651e3496ea708dc0782eca212
+  lord_hypersonic
+    LPG Gas Cylinder (aqui: Botijão vermelho)  https://sketchfab.com/3d-models/18ca9f4949fa4682a530af2fa29f6191
+  Lorenzo Drago
+    Antique wooden bookcase - Game model (aqui: Biblioteca de madeira)  https://sketchfab.com/3d-models/75aa9519195647d99cf1e2d4863dbe87
+  loxfear
+    Rusty Radiator (aqui: Radiador enferrujado)  https://sketchfab.com/3d-models/37aedf976c6c4264a122f30562ca2aac
+  Loïc
+    Gramophone (aqui: Gramofone)  https://sketchfab.com/3d-models/2458f980cf584c45a130df3fc39d47ff
+    Locker (aqui: Armário de vestiário aberto)  https://sketchfab.com/3d-models/ed00cf5ea92741eab1d9ce1371681618
+    Old desk Scene (aqui: Mesa de escritor)  https://sketchfab.com/3d-models/9bca78879f35438db7372814e62e924c
+    Vintage radio (aqui: Rádio de madeira)  https://sketchfab.com/3d-models/e2b64f5031fa45e8be661a89baeae3f0
+    Vintage Tv (aqui: TV vintage)  https://sketchfab.com/3d-models/2105d86b800140ef9648ba84f3294113
+  Loïc Norgeot
+    Rustic Fireplace (aqui: Lareira rústica)  https://sketchfab.com/3d-models/555ad0c9171e4e4191ad7aea96ab44dd
+  LuddePudde
+    Rusty airbase fuel tank (aqui: Tanque de combustível)  https://sketchfab.com/3d-models/5ac257aee23e47e0a0f91a4e07a40692
+    Some kind of energy barrel-thingy (aqui: Barris de energia)  https://sketchfab.com/3d-models/69d72e889d10451499be3759f1f36177
+  Lyskilde
+    Bicycle (aqui: Triciclo)  https://sketchfab.com/3d-models/25aa85eeba944baea33ce5cde985ca49
+    Gas Stove (aqui: Fogão velho)  https://sketchfab.com/3d-models/056ccf898f9e49acb6e3e370deabf184
+    Grandfather Clock (aqui: Relógio de pêndulo gótico)  https://sketchfab.com/3d-models/cef39f1bd3df43578236f273f273a873
+    Narrow gauge electric locomotive (aqui: Bonde velho)  https://sketchfab.com/3d-models/9863ce9aa4c449758a304a92dbb03d6f
+    RBM. Radio station (USSR) (aqui: Estação de rádio)  https://sketchfab.com/3d-models/c932a023509848a0ad284abdc2b1e047
+  M.Reslan
+    Book Cabinet (Vintage) (aqui: Estante azul com livros)  https://sketchfab.com/3d-models/aa9a7f23471a4bb6b461d5240c2bf1a7
+    Commercial Coffee Machine (aqui: Máquina de espresso)  https://sketchfab.com/3d-models/bab05bc7805d4b0dbc2cdcbb48441956
+  m31odyr
+    Pink Wooden Bathroom Cabinet with Basin and Sink (aqui: Pia de madeira clara)  https://sketchfab.com/3d-models/ef944e6d647d42889d7500cefb00f6ab
+  macriciox
+    Cardboard box (aqui: Caixa de papelão aberta)  https://sketchfab.com/3d-models/76fa80950b1f48a8ad6a8441fe443241
+    Wood Shipping Box (aqui: Caixa de exportação)  https://sketchfab.com/3d-models/32f726f65d0c49fe928785cbdead8ea7
+  Mandrake
+    Lantern (aqui: Lanterna preta)  https://sketchfab.com/3d-models/f0b0ea89f20b4f10bb583c449ae04d9c
+  Marek Picheta
+    Old gas furnace (aqui: Aquecedor a gás)  https://sketchfab.com/3d-models/ed7ef9ee74194732af7ce9cc07e4661b
+  mariaft.ft68
+    Scene (aqui: Cortina azul de gala)  https://sketchfab.com/3d-models/87f2d57d6d7e4f22b2ac2da367dd6007
+  Mark Bai
+    Fireplace (aqui: Lareira branca)  https://sketchfab.com/3d-models/e9854400c0c1410db01c8db897ef5359
+  matejbiskup97
+    Antique Wardrobe (aqui: Cristaleira alta)  https://sketchfab.com/3d-models/9e194868da754d55afc876127dc8f74b
+  Mateus Schwaab
+    Gravestones (aqui: Cruzes de cemitério)  https://sketchfab.com/3d-models/c8f26938ade646b2aa2decd7bb5cc82b
+  Mathias Tossens
+    Ramen-Yatai (aqui: Carrinho de ramen)  https://sketchfab.com/3d-models/26b5306f70df4848a7b740f8f3287613
+  matousekfoto
+    Heap of construction old debris bricks (aqui: Monte de tijolos)  https://sketchfab.com/3d-models/f76f6ec4e06f4e5d9e1f7273a5bff619
+    Rusty steel scrap pile (aqui: Monte de sucata)  https://sketchfab.com/3d-models/c04d941a7ff344dd8ddec9a76b772c7e
+    Wood chopping trunk base (aqui: Toco de lenha)  https://sketchfab.com/3d-models/a8196d4889464ab7b5dfdbae60cfd708
+  Matt LeMoine
+    Crutch and IV Drip (aqui: Suporte de soro)  https://sketchfab.com/3d-models/5cc65c6aed374220b67f7d60e679153e
+    Wall-Lamp (aqui: Arandela de cobre)  https://sketchfab.com/3d-models/f93be18847144f1fbd87930d2070cb71
+  matthewnixon
+    Japanese Sushi Stand (aqui: Barraca de sushi)  https://sketchfab.com/3d-models/a3435e3e2c6f4bd985a9a38936b1332d
+  MattMakesSwords
+    Russian GP-5  Gas Mask - (Filter Damaged) (aqui: Máscara de gás)  https://sketchfab.com/3d-models/a4cea22eddbf4e3fa7dd8d622642e635
+  maxdragonn
+    IBM 3278 terminal (aqui: Terminal de tela verde)  https://sketchfab.com/3d-models/b0470478089a4462afb4d5c4dd827b22
+  Maxim Lukyanov
+    Homemade Gas Mask (aqui: Máscara de gás feita à mão)  https://sketchfab.com/3d-models/12248b5e2134441b8215f18210e92af4
+  maximiliaanmaene
+    Military Cooler (aqui: Caixa térmica militar)  https://sketchfab.com/3d-models/696c4e2fbf7b408b8f16f818816a33bc
+  Maxmalow
+    Bed (aqui: Cama entalhada)  https://sketchfab.com/3d-models/8e77fe0f95e84ca6943e8636bc042570
+  Meanphrog
+    Dusty bookshelfs (aqui: Estantes de livros)  https://sketchfab.com/3d-models/caaf76f4506f4b01a2dffb553bae9342
+  megore
+    Dumpster (aqui: Caçamba cheia)  https://sketchfab.com/3d-models/bed7cc2208ae481f800a1d8516839be5
+  mfb64
+    Persian Malayer Runner Carpet (aqui: Passadeira persa)  https://sketchfab.com/3d-models/e93557d4dab344a9b4e19dd4579e3707
+    Persian Tabriz Pictorial Carpet (aqui: Tapete persa claro)  https://sketchfab.com/3d-models/0ce2fc1e54724cb79cbb08ab2182760a
+  mhart
+    Commode (aqui: Cômoda de seis gavetas)  https://sketchfab.com/3d-models/9a6e0fd974e74bc588a9fdc86598d7d0
+  Mick Chambers
+    Display Case (aqui: Vitrine de madeira)  https://sketchfab.com/3d-models/41a8f8d7c1a04ee5a0d90b4a82535351
+    Large Display Case (aqui: Vitrine alta)  https://sketchfab.com/3d-models/998fa31a95d843a190d450ecf86b656a
+  Miguel Salgueiro
+    Market Stall (aqui: Barraca de feira)  https://sketchfab.com/3d-models/8487a97ffa284a5e9787568bd0efcacd
+  Mikael H.
+    Old Wooden Grand Piano (aqui: Piano de cauda)  https://sketchfab.com/3d-models/c7c82e2445544191b541f2240ae8c4e7
+  mikelkel2
+    Old Filing Cabinet (aqui: Gaveteiro azul)  https://sketchfab.com/3d-models/89729ff6718840d6a10e5ea20d6904ce
+  mikotosnow
+    Dresser (aqui: Cômoda descascada)  https://sketchfab.com/3d-models/7b61a6e7d0fc4ba8b2f9388a37743d66
+  Milionna
+    USSR Soda Machine First Low (aqui: Máquina de soda velha)  https://sketchfab.com/3d-models/76677d5ac8af46a78f4db494a84ba280
+  minikinqp
+    Sci-fi Crate (aqui: Caixa selada)  https://sketchfab.com/3d-models/fc84962a144a410e9fa11f84c80ad16f
+  miranda.j.rice
+    Curtain (aqui: Cortina branca leve)  https://sketchfab.com/3d-models/7187bae2a1944e2ab5b9c91b400558f1
+  Mizuchi Sensei
+    Japanese Style Lantern (aqui: Lanterna japonesa longa)  https://sketchfab.com/3d-models/bedd61104d3b458b93fe2c78874ae8e0
+  Mohamed Zain
+    Wheel Chair (aqui: Cadeira de rodas enferrujada)  https://sketchfab.com/3d-models/e414718186d9486eae1fdd476ddc3151
+  mohamed.amir94812
+    Smart fridge (aqui: Geladeira com tela)  https://sketchfab.com/3d-models/d2d06c12322948c980877bf81fe42745
+  mohamedhussien
+    Ornate Mirror 01 4k (aqui: Espelho em arco)  https://sketchfab.com/3d-models/a3ad19a9186b445b9fae07f9f36f3bce
+  Moons
+    lavender_vase (aqui: Lavanda no vaso)  https://sketchfab.com/3d-models/7c92205759f24f8fb0a0974d192e2c74
+  Mrinal Kukreti
+    Indian street food cart and vendor (aqui: Carrinho de comida)  https://sketchfab.com/3d-models/c2106d6c043f486c8f17275c315326d8
+  MrM0lten
+    Rusty Wheelbarrow (aqui: Carrinho de mão enferrujado)  https://sketchfab.com/3d-models/2be2971dbfa742c292bfff11451d5bb8
+  mrudkovsky
+    Lantern (aqui: Lanterna de papel em pedra)  https://sketchfab.com/3d-models/5718fec0c54f42bcb87be258c39b168b
+  ms_Butor
+    Kitchen cabinet 1 (aqui: Cozinha completa em L, clara)  https://sketchfab.com/3d-models/6ad39b0f52ad439ea12cbfdc1a1dd37f
+  MustafaYerebasmaz
+    Microwave Oven (aqui: Micro-ondas preto)  https://sketchfab.com/3d-models/3421e492257f40959859104f46128304
+  nadia_sob
+    Vintage Kettle (aqui: Chaleira esmaltada)  https://sketchfab.com/3d-models/0047fa5e44334d3e9bd171ad2bf95ff5
+  NapoJax
+    Bathtub Game Ready Asset (aqui: Banheira com torneira dourada)  https://sketchfab.com/3d-models/536dbfc2fdbe4dec9203ab390b9a6eda
+  nasik05
+    Mirror (aqui: Espelho de pé claro)  https://sketchfab.com/3d-models/101efa7e4e7b4b59b975bfbb589432c3
+  Nazzareno Giannelli
+    Exterior Shower (aqui: Chuveiro de madeira)  https://sketchfab.com/3d-models/9fb41b0953f84e778c8fef65e01b93c2
+  neverfollow81
+    Desk (aqui: Mesa com gavetas abertas)  https://sketchfab.com/3d-models/8c3b402a4c21466c99c18f3a58701b47
+    Simple metal foldable chair (aqui: Cadeira dobrável de metal)  https://sketchfab.com/3d-models/c5bc470c3c9b4dc190f654cd7ac1405b
+  NeverSleep
+    Old Barrel (Free Download) (aqui: Barril velho)  https://sketchfab.com/3d-models/5dab1dc5474b4bfc8a6f284fe25ab40b
+  NguoiDaiViet
+    Bathtub (aqui: Tina encardida)  https://sketchfab.com/3d-models/4bdfc355b74c4866ae8f3d84f34bbeb0
+  Nik
+    Street Electric Boxes - Urban Tbilisi (aqui: Quadros elétricos com fios)  https://sketchfab.com/3d-models/1d7c31e9970842cbaef2e339e8a4504a
+  nikita.bulgakov
+    Steampunk Lamp (aqui: Luminária de cano)  https://sketchfab.com/3d-models/8f7645b380384194a5385ff566027949
+  NikiYani
+    Neon Sign (aqui: Neon aberto)  https://sketchfab.com/3d-models/b45ac0a6e8e54932a205aa9d3793db3e
+  Nils Folker
+    Throne (aqui: Trono de madeira)  https://sketchfab.com/3d-models/bfc6d2989bb0411d9572733d35c3e6d1
+  Noel
+    Old and dusty multi-crate storage (aqui: Caixotes com lona)  https://sketchfab.com/3d-models/f0596d78d9d24107a4401fd6ef1843c4
+  Nollien
+    Bedside table old (aqui: Aparador descascado)  https://sketchfab.com/3d-models/cd3bbd95036b47b89b73f55ae94847fd
+  NoMoreFeelings
+    Vintage Terminal (aqui: Terminal vintage)  https://sketchfab.com/3d-models/847c174b86e24d868d25217ca2297886
+  NotAnotherApocalypticCo.
+    Set of Cardboard Boxes (aqui: Caixas de papelão)  https://sketchfab.com/3d-models/8986ba512f704ac5b253286a0d1ad8bb
+  NXTLVLPLY
+    Soulmate Jacuzzi (aqui: Jacuzzi)  https://sketchfab.com/3d-models/ae75ae3e7dd24652b008e95e8b4b93d5
+  O_Hitsuji
+    Outdoor Wood-Burning Stove (aqui: Panelão na lenha)  https://sketchfab.com/3d-models/a40090d00486432a8218df581a6346aa
+  octopushh
+    Haunted dollhouse (aqui: Casa de bonecas assombrada)  https://sketchfab.com/3d-models/bff7327e98024d5d99c76541fca78c8f
+  Odlab
+    Stretcher (aqui: Cama hospitalar)  https://sketchfab.com/3d-models/bd69f5a963714cb2b2c08ee098a03aab
+    Washbasin (aqui: Lavatório comprido velho)  https://sketchfab.com/3d-models/06292c9fb8cc46058a7e0a9d3e69d012
+  Oliver Triplett
+    Oil Drums (aqui: Tambores coloridos)  https://sketchfab.com/3d-models/f98003d19cd247f8aa4daad50c28512a
+    Old Couch (aqui: Sofá remendado)  https://sketchfab.com/3d-models/8da7e0d122f544e2862b4e592988e183
+    Propane Tank (aqui: Botijão branco)  https://sketchfab.com/3d-models/d0fd95adb402424c84ef6f715d529363
+    Rusty Folding Chairs (aqui: Cadeiras dobráveis jogadas)  https://sketchfab.com/3d-models/636b1ae89d9449b8bcd670adbb7eb173
+  Olivercharlton11
+    Toilet (aqui: Privada com tampa de madeira)  https://sketchfab.com/3d-models/cf7f142c5aa8439d9b8d545993efdac4
+  OliverMatheGames
+    Japanese Maple Tree (aqui: Bordo japonês)  https://sketchfab.com/3d-models/b6eb627413ed40fdb8b0a1e1c9038fa9
+  Olli_one
+    Suitcases (aqui: Pilha de malas)  https://sketchfab.com/3d-models/998cccab49ed496586994d9f4774daa0
+  olofunot
+    Industrial robot arm (aqui: Braço robótico)  https://sketchfab.com/3d-models/b4b5931851754747a734f72234c87e38
+  One80 Solar
+    Braced Single Post Carport (aqui: Garagem solar)  https://sketchfab.com/3d-models/d1b8914c07514268b8d4111fc8de89ca
+  Osho
+    Soviet TV KVN-49 (aqui: TV antiga com toalha)  https://sketchfab.com/3d-models/afb71024325c40eaacf2032868ca6f88
+  Padraig Daly
+    Teddy Bear (aqui: Ursinho)  https://sketchfab.com/3d-models/140210b5790a4a4683f932cab2f1e3a9
+  Pandurus
+    Potted Monstera Deliciosa Mid-Century (aqui: Costela-de-adão)  https://sketchfab.com/3d-models/1ab9bf841df04c07b1819be596327629
+  paraverun
+    Old Piano (aqui: Piano claro)  https://sketchfab.com/3d-models/8b6b1487054a4a1b9a640387f5b819c2
+  patrakeevasveta
+    Neon mushrooms - Day 1 (aqui: Cogumelos de neon)  https://sketchfab.com/3d-models/812b0bb091454cd69a2b6a81acd633b2
+  Paul Subert
+    Pillow (aqui: Almofada listrada)  https://sketchfab.com/3d-models/76c11a5e35b942c7ab707aa84c5cacc7
+  Payam Tavakoli
+    Sci fi Monitor (aqui: Tela de dados)  https://sketchfab.com/3d-models/37a0fbbf74cd41bdb91c37156954d7c1
+  Pedro Silva
+    Wooden Shelf with Drawers (aqui: Estante branca)  https://sketchfab.com/3d-models/444277a220bb45f1bead2fe4973ba671
+  petar.gachev
+    Old Phone Blue 2 (aqui: Telefone azul velho)  https://sketchfab.com/3d-models/f010badd4b564f79ac5f293922baf5c6
+  Peter Primini
+    Turbine (aqui: Turbina eólica)  https://sketchfab.com/3d-models/76a5c63001e14041be291a5b1a3d924b
+  Phobos
+    Shoes (aqui: Sapato de salto)  https://sketchfab.com/3d-models/8202cb5fdf654563aa6e3d8e188a17d1
+  Pixel
+    Mill-wind (aqui: Moinho branco)  https://sketchfab.com/3d-models/d53ed9dc8f624db9be4c7f3ec22a8e8b
+  pixelgrapher
+    Antique Iron Safe (aqui: Cofre antigo)  https://sketchfab.com/3d-models/196cf0d3d5094b50874dbf51064a7d3e
+  pizzaguyty
+    Palm Tree tall (aqui: Palmeira de leque)  https://sketchfab.com/3d-models/557ea8d4527f47e8bbc657e2764b7cab
+  plaggy
+    CC0 - Plastic Wash Basin 2 (aqui: Bacia de plástico)  https://sketchfab.com/3d-models/1524f04f2d8147d7a63d36bfee1c5458
+  poala
+    Game Ready Asset - Wood Pallet (aqui: Palete)  https://sketchfab.com/3d-models/c3fd982e932b4ac6951c58200d08f913
+  polbrainstorm
+    Game Ready Sidecar Motorbike (aqui: Moto com sidecar)  https://sketchfab.com/3d-models/57cc86a9181d4691beef56000aac3bf2
+  pronko.tata
+    Candy's machine (aqui: Máquina de chiclete)  https://sketchfab.com/3d-models/31ae4708a6bb48cfbd0b7397f480995e
+  Ragnarrokk
+    Books (aqui: Prateleira com livros)  https://sketchfab.com/3d-models/4187c26ebd76413181528663df783a26
+    SCI-FI Bed (aqui: Beliche futurista)  https://sketchfab.com/3d-models/9f94c0a097814596aa3f1f8ecae73fc7
+  Raphael Escamilla
+    Designer Pouf Ottoman 01 (aqui: Puff de gomos)  https://sketchfab.com/3d-models/1f47f62607204b56a4746216bc2c4b05
+    Green City Trash Can (aqui: Lixeira de praça)  https://sketchfab.com/3d-models/c5d23e21daef4fc2a62704149f5f9af6
+    Marbel & Brass Coffee Table (aqui: Mesa de mármore e latão)  https://sketchfab.com/3d-models/138b321d34a54870b8d8e6127d1f4c5f
+    Old Acoustic Guitar (aqui: Violão)  https://sketchfab.com/3d-models/a1ad2734fdf14d0b90e90aea8a6c1dad
+  rastleks
+    Bean Bag (aqui: Puffs verdes)  https://sketchfab.com/3d-models/faea9d00f0874a1bb9ce61b6d680f3d6
+  re1monsen
+    Cryostasis Chamber (aqui: Tanque de criatura)  https://sketchfab.com/3d-models/a57dd7c2172d4e009989782277c42c63
+    Medical X-ray Image Viewer - 200 Uploads! (aqui: Negatoscópio)  https://sketchfab.com/3d-models/1caaa90f0e6b48d08109e517ddd8aab0
+  Red Fox / nokillnando
+    MFP Office Printer (aqui: Impressora de escritório)  https://sketchfab.com/3d-models/d55f6fca7c3d45c883bbff770672970d
+  Ren Viro Store
+    Wash Basin Stand (aqui: Gabinete claro)  https://sketchfab.com/3d-models/b02727808f1f46468e071edfd291060e
+  Render Blue
+    Sci-fi Computer (aqui: Maleta de comando)  https://sketchfab.com/3d-models/43f296dbc51b40e2b80cb90698c2837b
+  richterbelmont26
+    Chandelier (aqui: Candelabro de chão)  https://sketchfab.com/3d-models/ff204a2d9aee417682e0679f5b3dc7d3
+  riikkakilpelainen
+    Retro Arcade Cabinet (aqui: Fliperama retrô)  https://sketchfab.com/3d-models/23f351d1b3b64e60a6fc204efd97e161
+  RimasBe
+    wooden coffee table (aqui: Mesa de pedestal)  https://sketchfab.com/3d-models/031dba0a7ef44158b7c3a1186438db64
+  rizky alamsyah
+    Wardrobe (aqui: Guarda-roupa preto)  https://sketchfab.com/3d-models/e48bb01993c7464ea09a02465c87d25d
+  rollthebryce
+    Construction Barricades (aqui: Cavaletes de obra)  https://sketchfab.com/3d-models/32fd7c8c35854920b9557d1aa71af3fe
+  RosticOstafi
+    Rose bush (aqui: Roseira)  https://sketchfab.com/3d-models/3f97dc47b0fd4b1382f169d2f1d3b309
+  Ryan_Nein
+    Coffee Maker (aqui: Cafeteira)  https://sketchfab.com/3d-models/383923d4412f4b66937d9c1779a9a0a2
+    Gibson SG Guitar (aqui: Guitarra)  https://sketchfab.com/3d-models/2007af7561fe46958d1f7e92dff8a40d
+    Side Table Dresser (aqui: Criado-mudo de cerejeira)  https://sketchfab.com/3d-models/e93ac78171c342f7b2424c6181ba4605
+  ryanwalker
+    Ramen Stand (aqui: Balcão de ramen)  https://sketchfab.com/3d-models/0291d6336001499aa7d61aec0603a647
+  Ryoce
+    Greenhouse Victorian (aqui: Estufa vitoriana)  https://sketchfab.com/3d-models/e00471c89eec45ae8ddb9b06e3f1966e
+  Rzyas
+    Old bed (aqui: Cama de ferro podre)  https://sketchfab.com/3d-models/31593496852544d68985c8e938ff6c78
+  Sahir Virmani
+    Japanese Stone Lantern (aqui: Lanterna de pedra)  https://sketchfab.com/3d-models/e0417d1e05984727a50f9ab1451d162d
+  Sam Constance
+    Filthy Bed (no sheets) (aqui: Colchão de casal encardido)  https://sketchfab.com/3d-models/07b215740eb04ef3a6f1382f8c6f7993
+  Santa Cruz Museum of Art and History
+    Dr. Cureton's Dentist Chair (aqui: Cadeira de dentista velha)  https://sketchfab.com/3d-models/a32f9033a335492e9087664d56af3673
+    Mary, Albert, and Rholandus Jones Tombstones (aqui: Lápides)  https://sketchfab.com/3d-models/f6235ea6674642ce9ec1b29679f98d5c
+  Santeri Riikonen
+    OrbBot (aqui: Robô flutuante)  https://sketchfab.com/3d-models/e6c9ac17dda84c62b587ae1b184d9c69
+  SantyFrow
+    Food Stand Green Mixer (aqui: Batedeira)  https://sketchfab.com/3d-models/8554924e6142498f8b46df1b0e34bfc2
+  Scanamatics
+    MOPED Derbi DS-50 Scooter (aqui: Scooter)  https://sketchfab.com/3d-models/5e3ba0954ffc4a8f853c86cb7fdaa91b
+  Scar56
+    Ficus Bonsai (aqui: Bonsai)  https://sketchfab.com/3d-models/f420ea9edb914e1b9b7adebbacecc7d8
+  seenoise
+    Anvil Nature Morte (aqui: Bigorna no toco)  https://sketchfab.com/3d-models/970427a0aff3465689ac509f4fde9d94
+    Soviet Fridge "ZIL Moskva" (aqui: Geladeira vermelha aberta)  https://sketchfab.com/3d-models/ea1ea4d5847b4550bc58ef4107df6f94
+    Warn Wardrobe (aqui: Guarda-roupa antigo)  https://sketchfab.com/3d-models/b3a99e956be64ab6958f7f5e1895f031
+  Seismic_Creations
+    Carpet (aqui: Tapete imundo)  https://sketchfab.com/3d-models/434fcc9211e1434dbee7c5024c191c4c
+  SGTIncogniTO
+    Old Tv (aqui: TV velha de madeira)  https://sketchfab.com/3d-models/cc3f2e306e3c46ecb96bf47631bc76cd
+  Shaddy
+    Victorian Street Lantern (aqui: Poste vitoriano)  https://sketchfab.com/3d-models/4c23a8c8d15c45118c4879e3712eb5b7
+  Shahriar Shahrabi
+    Iranian Restaurant Couch bed (aqui: Divã de madeira com almofadas)  https://sketchfab.com/3d-models/ddea88d7d2b04416bc6764cced120352
+  Shannen Art
+    Hanging mine lamp (aqui: Lâmpada de mina)  https://sketchfab.com/3d-models/4d18ba843ae24b94a5ffc77717256c8c
+  shashkinv1ad
+    Operating Table (aqui: Mesa de cirurgia)  https://sketchfab.com/3d-models/e3a4512227d34b098e2ef0d11c8a80fd
+  Shedmon
+    Dirty Toilet (aqui: Privada imunda)  https://sketchfab.com/3d-models/389d5427a1f344c4aa4883ec5a6aaf05
+    Electric Kettle (aqui: Chaleira elétrica)  https://sketchfab.com/3d-models/8409a088f7ab498ca4393b4669caa741
+    Jerrycan (aqui: Galão de combustível)  https://sketchfab.com/3d-models/573c8ad93e2d4e7cad73cb6cf0ca1476
+    Old Sink (aqui: Pia de parede velha)  https://sketchfab.com/3d-models/4e8ce1e067b6426494cf724dbe4e0f71
+    Potion Bottles (aqui: Poções)  https://sketchfab.com/3d-models/728fcf56c04c4784a3354d1c1a79e1c2
+    Safe (aqui: Cofre digital)  https://sketchfab.com/3d-models/ce94013313394bd88c40621fb99e8791
+    Wooden Bed (aqui: Cama de madeira escura)  https://sketchfab.com/3d-models/34cdfe3cfc4f467bad8fb088a3949f3d
+  Shining Salt
+    Rug (aqui: Tapete ensanguentado)  https://sketchfab.com/3d-models/079a0803c3e243928c674edee96f3dd4
+  shuvalov.di
+    Bar Stool (aqui: Banco de bar de couro)  https://sketchfab.com/3d-models/33ba9101817a4ed5827ea906766c02b7
+    Candle chandelier (aqui: Lustre de velas vermelhas)  https://sketchfab.com/3d-models/f826ae63f3814dca9237675358b2de4d
+  Simon Phan
+    Used Laundry Machine (aqui: Lavadora industrial)  https://sketchfab.com/3d-models/c198c7d48d1546c39d98bf40738bdede
+  SK3D
+    Old school desk "USSR" (aqui: Banco de escola velho)  https://sketchfab.com/3d-models/ca45829b1b634ddbba186d595a1a5d2c
+  Slan3D
+    Glass Table (aqui: Mesa de vidro e madeira)  https://sketchfab.com/3d-models/052afb862e7d4d50bc091cd7019f8b6f
+  Smokahontas
+    French Door Refrigerator - Stainless (aqui: Geladeira inox)  https://sketchfab.com/3d-models/ebe62ed6dd9b446a9c9b7d7d6a8086e7
+  SneakyMrRed
+    Vintage Steamer Trunk (aqui: Baú de navio)  https://sketchfab.com/3d-models/78d7b6f1e70041c498663b4a4145c559
+  soidev
+    Old Soviet Portable TV (aqui: TV portátil)  https://sketchfab.com/3d-models/5db1672fb31f41678c0e8c948c5247aa
+    Restaurant Kitchen Set - Part 1 (aqui: Panelas e tábuas)  https://sketchfab.com/3d-models/129dd2f84879477ea261b422d21491f4
+  sotocodes
+    Wine Bottle (aqui: Garrafa de vinho)  https://sketchfab.com/3d-models/651e6b77329043ecb89cf5e75f5fe209
+  Sousinho
+    Old rubbish Skip (aqui: Caçamba de entulho)  https://sketchfab.com/3d-models/2f9aa03ede3a46a0888e76fed382667f
+    Small Old Rusted oven (aqui: Forno de sucata)  https://sketchfab.com/3d-models/1d0a51e94a34429e900c1fd43d45f853
+  sp1cy.offc
+    Radio Receiver AN/GRR-5 (aqui: Receptor militar)  https://sketchfab.com/3d-models/20ac5f5ccf73491cb0f58e1d94445b04
+  Spellkaze
+    Server Rack (aqui: Servidor)  https://sketchfab.com/3d-models/62f6779cb7e448b19aaf58544c3c7218
+  stealth86
+    Beach Chair (aqui: Cadeira de praia)  https://sketchfab.com/3d-models/57e9477018d244378302070a8738b566
+  Steven Janes
+    Retro Vending Machine (aqui: Bomba de gasolina retrô)  https://sketchfab.com/3d-models/2390b6696cde4fc9bb999e0bb923a785
+  sudreyskr
+    Computer #1 (aqui: Central de rádio e telas)  https://sketchfab.com/3d-models/541747a461f84142a113e2f591a7eb9b
+    UNIVAC Computer (aqui: Computador de sala)  https://sketchfab.com/3d-models/2a5241d9d24c4e129d6dadc0b0734006
+  SuperMopsek
+    Old Ammo Crate (aqui: Caixa de munição de madeira)  https://sketchfab.com/3d-models/6a834e917e4f4194a29e9f66e6915d8a
+  SusanKing
+    Modern ceiling lamp (aqui: Pendente preto)  https://sketchfab.com/3d-models/1b528c6ab04e42f990105db142cd71bd
+    Pillow, cushion (aqui: Almofada vermelha)  https://sketchfab.com/3d-models/47a08beda8ae415fa22f27087cc499cd
+    Towel (aqui: Toalha no gancho)  https://sketchfab.com/3d-models/2b3543bb1b924a36ac8b12d871477989
+  SushiKev3d
+    Toilet (aqui: Privada podre)  https://sketchfab.com/3d-models/868beb5a0e6840d7a1d647a42a5e5a8c
+  SyntaX
+    Supermarket Fruit (aqui: Banca de frutas)  https://sketchfab.com/3d-models/aeeddc5692234bb793460be149e611db
+  T I A N
+    School Desk and Chair (aqui: Carteira de escola clara)  https://sketchfab.com/3d-models/004b95391e4e48a797ee8d0cf612b5cf
+  ta.holovan
+    Wooden carriage large_HP (aqui: Carroça coberta)  https://sketchfab.com/3d-models/cf8404e8ca7c463bbf50e700355bbc89
+  TabbieCat
+    Curtains (aqui: Cortina vermelha gasta)  https://sketchfab.com/3d-models/3bcbef09de9846069745893615aae970
+  Tactical_Gamer
+    Tent (aqui: Barraca de acampar)  https://sketchfab.com/3d-models/9006af5d7af4491dbb573fdddaf8b30b
+  takeboncog
+    Military Stove (aqui: Fogareiro militar)  https://sketchfab.com/3d-models/0383483530294083b294e0747c601a75
+  tboiston
+    Big ol generator (aqui: Gerador azul grande)  https://sketchfab.com/3d-models/5bddb9b303ad4c448421aea21a1f6311
+    Locker room bench (aqui: Banco de vestiário)  https://sketchfab.com/3d-models/14a60c19ae654f7aaf75902fb6363029
+    Power Generator thing (aqui: Gerador grande branco)  https://sketchfab.com/3d-models/0fd0fdbd068d45ff9fd076ba5bf36a9f
+    Science lab cabinet (aqui: Armário de laboratório)  https://sketchfab.com/3d-models/121829e2dbef45128ba5c9b04d0f03ce
+    Water cooler (aqui: Bebedouro)  https://sketchfab.com/3d-models/4b88c4c4e94c497ca39f831f374e89fc
+    Whiteboard (aqui: Quadro branco)  https://sketchfab.com/3d-models/d0b05bd140734a799666f0a29e1fe1bb
+  tediuminteractive
+    Sci-fi Desk and Chair (aqui: Mesa e cadeira azuis)  https://sketchfab.com/3d-models/677c70fe6e614791ba7ebd96d7e3101c
+  Tejay21
+    Chinese Kettle (aqui: Garrafa térmica)  https://sketchfab.com/3d-models/f1a02a32791a44c8b97b71360abb8e31
+  Teslov
+    Old wooden dining table (aqui: Mesa de jantar velha)  https://sketchfab.com/3d-models/a4b92176d14d427fb735b09034f44274
+  The Motion Tree
+    Bathroom Shower (aqui: Chuveiro preto)  https://sketchfab.com/3d-models/5c83e56b60c74d27974009672b9c3fc9
+  TheDrone
+    Sack_v2 (aqui: Saco de pano)  https://sketchfab.com/3d-models/74f60f70effb486faf645519b3dae1a9
+    table (aqui: Mesa branca com tampo)  https://sketchfab.com/3d-models/132b635ab00748ab905bbc279497d6d9
+  thethieme
+    Dresser with seat (aqui: Banco com gavetas)  https://sketchfab.com/3d-models/c001f32e063b4af382b4ed0f58a1937f
+    Messy Bed (aqui: Cama branca desarrumada)  https://sketchfab.com/3d-models/b49dc1778b0b430cabdbad327d6e2e0d
+    Messy bed 2.0 (with wall mounted backboard) (aqui: Cama de casal desarrumada)  https://sketchfab.com/3d-models/a2b2645701c94fa49e65661806219c6b
+    Office Chair Modern (aqui: Cadeira de escritório)  https://sketchfab.com/3d-models/675f34f7304e4d92812a41e9750539aa
+    Old Radiator (aqui: Radiador)  https://sketchfab.com/3d-models/8a1a2e0263aa401591c1e87d824a79ef
+    Side Table (aqui: Aparador menta)  https://sketchfab.com/3d-models/a8a07aa0da264ecd8c445ab3b85d7a2e
+  ThisTeam
+    Battery Pack by ThisTeam (aqui: Banco de baterias)  https://sketchfab.com/3d-models/37fb8d46df784b6eb50a49d80d766adf
+  Thomas Flynn
+    Haida Totem Pole, circa1860-70 [section] (aqui: Totem)  https://sketchfab.com/3d-models/66217f6571b448159dedb790bf5c42c1
+    Lion Fountain, British Museum, London, UK (aqui: Cabeça de leão)  https://sketchfab.com/3d-models/848febec01804cdc8a4b657075e92d75
+  Thomas Lean
+    A Backpack For An Adventure (aqui: Mochila de aventura)  https://sketchfab.com/3d-models/2ad86321197a49feb54b7726743d7fd0
+  Thomas_Crozelon
+    Western Safe (aqui: Cofre do velho oeste)  https://sketchfab.com/3d-models/fd9c2492eb7a4aabb19597af10269f5a
+  Thunder
+    Chandelier (aqui: Lustre de chifres)  https://sketchfab.com/3d-models/cf6f7906f2e9466d975135a96191785c
+    Medival Wc (aqui: Casinha (banheiro de fora))  https://sketchfab.com/3d-models/d39e393393584f25af417c23e4394d69
+    Military Tent (aqui: Tenda camuflada)  https://sketchfab.com/3d-models/625c6552f81d47fa9a1a3566b5219f69
+    Pirate Lantern (aqui: Lanterna de navio)  https://sketchfab.com/3d-models/317dac94ec404bdbaa6d41a85e04f51c
+    Post-apo Solar (aqui: Placa solar de sucata)  https://sketchfab.com/3d-models/dbb8f79e62904810ad47db92920be94c
+    Street Garbage (aqui: Lixo espalhado)  https://sketchfab.com/3d-models/ac3cbefaaaaa4719bd2410bffc2556bb
+    Trainwagon Post Apo (aqui: Vagão transformado em casa)  https://sketchfab.com/3d-models/992343dcfd274a08a2d047228542a7f3
+  THunter
+    Old Wooden Cabinet (aqui: Armário com escrivaninha)  https://sketchfab.com/3d-models/919f4e79b11d4feca575fdc9213109dd
+  Tijerín Art Studio
+    Ceiling lamp flower style (aqui: Pendente flor)  https://sketchfab.com/3d-models/018cff2beb324e609446af6f64d059e2
+  Timothy Ahene
+    Sink and vanity (aqui: Gabinete com espelho)  https://sketchfab.com/3d-models/6e20541ed8f543b28d2e71aef79b7b5e
+  tinybros
+    Italian Coffee Machine "Moka". (aqui: Cafeteira italiana)  https://sketchfab.com/3d-models/da2a763a51d340da8a3339414e44b8c3
+  tissinouk
+    Angelo Freestanding Bath (aqui: Banheira oval)  https://sketchfab.com/3d-models/dcd691724f6b4d29a6d16def24d14e6e
+  tobei
+    toilet paper dispenser (aqui: Papel higiênico de parede)  https://sketchfab.com/3d-models/96e96772a7564df0b417244bd2be33f3
+  tojamerlin
+    bamboo tree (aqui: Touceira de bambu)  https://sketchfab.com/3d-models/d0161434cf6844a8bc6eaeb0c0692ed0
+  Tom F
+    Game Ready Loot Crate - Free Asset (aqui: Caixas verdes de suprimento)  https://sketchfab.com/3d-models/1f8f587ee25c4554a8cd10cd66ec2179
+    Police Drone (aqui: Drone da polícia)  https://sketchfab.com/3d-models/7f014be2705844c49152bfa1eb66fd86
+  Tom Seddon
+    Mid Century Modern Sofa (aqui: Sofá anos 60)  https://sketchfab.com/3d-models/1f9f52ae17d642b582d0c5ccf9dd64b3
+  TooManyDemons
+    Barrels! (aqui: Pilha de barris)  https://sketchfab.com/3d-models/1009f5c51391437e9ed2b97f04b9af31
+    Old Paper & Cardboard Boxes (aqui: Monte de papel e papelão)  https://sketchfab.com/3d-models/72a4804f8a4d4de18e59abb60b81c54f
+  tris.blend
+    Old hospital bed (PBR|GR) (aqui: Cama de hospital velha)  https://sketchfab.com/3d-models/3b2ccb0cc5fc4dda8c929300ccd3d49c
+  TunZharif
+    Old Lantern (aqui: Lampião enferrujado)  https://sketchfab.com/3d-models/685ae71072744c459e74d9e7a17766a0
+  Tycho Magnetic Anomaly
+    Cyber Orb (aqui: Orbe holográfico)  https://sketchfab.com/3d-models/8a81aa847da74a5cb36bd8ba13f6ae5e
+  Tyler P Halterman
+    Desktop Computer (aqui: Computador com tela azul)  https://sketchfab.com/3d-models/561abc2fc95941609fc7bc6f232895c2
+  ukocabay
+    80's Hair Dryer (aqui: Secador de cabelo)  https://sketchfab.com/3d-models/245892bf032442d3bcd306158510c9b8
+  ul1tka
+    Sci-Fi crate / ammunition box (2) (aqui: Caixa futurista branca)  https://sketchfab.com/3d-models/342efe4d70f94d37a4edd66a15c39502
+  UROD Engine
+    Curtain a prop (aqui: Cortina vermelha com varão)  https://sketchfab.com/3d-models/e5b01c717dbd4244b861168eddd67375
+  Urpo
+    Sofa (aqui: Sofá bege)  https://sketchfab.com/3d-models/80edec2de8c04a4fb335a48b550a2336
+  VassKacsoHunor
+    Broken Steampunk Clock (aqui: Relógio de engrenagens)  https://sketchfab.com/3d-models/c440d78639b74e77ba6ae375f9cbf5b7
+  Vermos
+    Bonsai (aqui: Bonsai torto)  https://sketchfab.com/3d-models/8b73fd97545b468288cd9ba03c93d358
+  Victor
+    Pizza! #3DST6 (aqui: Pizza)  https://sketchfab.com/3d-models/5b72a76136d547bf9789db41ac2323e2
+  Vie Dinh
+    Sushi Bar (aqui: Sushi)  https://sketchfab.com/3d-models/f699052fd5d7428ca67ba8e84afa1246
+  Viktor Kiseliov
+    Old Bed (aqui: Cama azul enferrujada)  https://sketchfab.com/3d-models/6251708b41514ee6b4fec0e3955c4b69
+  Ville Seppänen
+    Snake Statue (aqui: Altar da serpente)  https://sketchfab.com/3d-models/794b77a3e4654a669cf259d20dc89ec7
+  Vincent074
+    Dusty Piano (aqui: Piano empoeirado)  https://sketchfab.com/3d-models/fe58e81e5fa940319e79796e23053182
+  VirtualBG
+    Sofa Patricia (aqui: Sofá azul clássico)  https://sketchfab.com/3d-models/a5ed5a1f630b4d689b2d65e5ae8b56fa
+  VisitLab Cineca
+    Stove, Sink, Dish drainer, Kitchen hood (aqui: Pia, fogão e escorredor)  https://sketchfab.com/3d-models/5ecd80e632b042a2a5e19af41d643286
+  Vladislav Laryushin
+    Water Wheel AO (aqui: Roda d'água)  https://sketchfab.com/3d-models/5da90b23c5214090b7c4beb47e259bba
+  VladNeko
+    Vintage Bicycle (aqui: Bicicleta antiga)  https://sketchfab.com/3d-models/1795f6e907634afda88fdaf45f67b279
+  Vladyslav Holhanov
+    Bathroom (aqui: Banheira de mármore verde)  https://sketchfab.com/3d-models/f1b05ddf1b634481903e353d41b6a654
+  VoGAn
+    old_leather_armchair (aqui: Poltrona de couro velha)  https://sketchfab.com/3d-models/ae47fb3d061045569f1089aaabd840ca
+  Václav Pleticha
+    Steampunk chest (aqui: Baú steampunk)  https://sketchfab.com/3d-models/8971ef185bae4ead9fb26ee3546d3ac4
+  Warkarma
+    2018 Flat screen TV (aqui: TV plana)  https://sketchfab.com/3d-models/d885976821324ceb8fa4f1fa569b0295
+    Kettle (aqui: Chaleira queimada)  https://sketchfab.com/3d-models/04342898e09c4b82a037b2830fd8ddd6
+    Texturing Suitcase Challenge (aqui: Mala de viagem)  https://sketchfab.com/3d-models/a073561befef4547a4edd426d9e0eac7
+  Whostea
+    Coat Rack (aqui: Cabideiro)  https://sketchfab.com/3d-models/72e821fc75d9473183a63d548959693b
+  wolfgar74
+    Medieval Fireplace (Free) (aqui: Lareira medieval)  https://sketchfab.com/3d-models/36b73510064943d2b7a08918339dfb99
+    Medieval Fountain Empty (Free) (aqui: Fonte de pedra)  https://sketchfab.com/3d-models/952a9c257db641229902c36abb97e8bc
+    Victorian Fire Place (Free) (aqui: Lareira vitoriana)  https://sketchfab.com/3d-models/7154a82dc7844075996c65aeb508bfd5
+  wolkoed
+    Old Bathtube (aqui: Banheira velha)  https://sketchfab.com/3d-models/2f1706233a3248cf9a74586fc2e7120c
+  Xill
+    Toilet (aqui: Privada)  https://sketchfab.com/3d-models/24d1b493899d407780140688abae19bc
+  Y_r9
+    Sushi & ramen Booth (aqui: Quiosque de ramen)  https://sketchfab.com/3d-models/a5f157162371471b86f6fd5fc64e786c
+  YD Visual
+    Cyberpunk animated japanese LED neon sign (aqui: Placa de LED japonesa)  https://sketchfab.com/3d-models/fab087c62fc3459a8b7664757d980c28
+  YJ_
+    Phone booth (aqui: Cabine telefônica)  https://sketchfab.com/3d-models/f52615a329da4908a42f5fae1d0f37d1
+  YoeriBervoets
+    Generator LP (aqui: Gerador amarelo)  https://sketchfab.com/3d-models/9127ac84a3c84d56be6e3993ed350eff
+  Yolala1232
+    Gaming Desktop PC (aqui: Mesa de streamer)  https://sketchfab.com/3d-models/d1d8282c9916438091f11aeb28787b66
+  yonimantz
+    Eye egg (aqui: Frigideira com ovo)  https://sketchfab.com/3d-models/de918c5094e9407388283c1e6aae6ea3
+  Yu
+    Hydrangea macrophylla (Ajisai) (aqui: Hortênsia)  https://sketchfab.com/3d-models/2a3ca140b058409992ac72b30564cbcf
+  Yury Misiyuk
+    Kitchen set_02 (aqui: Tábua e talheres)  https://sketchfab.com/3d-models/d743187f39d14827aac2cbd04260e1b5
+  ZareShadows
+    Gazebo (aqui: Gazebo)  https://sketchfab.com/3d-models/ab95dfb3816e4160989f26972c4c7c39
+  zeg.ai
+    Rug (aqui: Tapetinho de banheiro)  https://sketchfab.com/3d-models/fb0a0301abf6431485b70e497aa3f5bc
+  Zian
+    Fridge(Silent Hill) (aqui: Geladeira antiga)  https://sketchfab.com/3d-models/8958d5065ce94a54b12d03568a0b45e7
+    Gas Stove (aqui: Fogão vintage branco)  https://sketchfab.com/3d-models/fe4339a62a544ec081d23f85e1a8c7f7
+    Old Books (aqui: Fileira de livros antigos)  https://sketchfab.com/3d-models/f92ca232c92648a2aa28fa1ca3f9b907
+  Ziaraallman_3D
+    Dirty and Worned Sofa (Drake) (aqui: Sofá de couro gasto)  https://sketchfab.com/3d-models/3ef0f317d63246ffabfc6d5360c35d91
+  ZIRODESIGN
+    SPEAKERS (aqui: Paredão de som)  https://sketchfab.com/3d-models/09b0bd6a1f2b4a69906cc045a3126275
+  Zlat
+    Washing Machine (aqui: Máquina de lavar)  https://sketchfab.com/3d-models/a27aa928a6664473a0ebfbe2c7f72b23
+  zvanstone
+    Sunflower (aqui: Girassol)  https://sketchfab.com/3d-models/3a9514b8df044abe809432201b8f1c6e
+  ¡Jacques
+    Generic Modern Chair (aqui: Cadeira estofada)  https://sketchfab.com/3d-models/a3de0188b33d4994ab278c1a7e1a38e9
+  影狼 刄月
+    Wooden lantern（　木製灯篭　） (aqui: Poste japonês vermelho)  https://sketchfab.com/3d-models/80ae3e593b594e5fa5390900115b61b4
+
+  Licença CC0 (domínio público)
+
+  SMK – National Gallery of Denmark
+    Venus de Milo #StatuesTexturingChallenge [SMK] (aqui: Estátua clássica)  https://sketchfab.com/3d-models/2983d92ac4e744f485492580ca7629f2
+  The Smithsonian Institution
+    Baluster vase, from a five-piece garniture (aqui: Vaso de porcelana azul)  https://sketchfab.com/3d-models/76a3f7bf75d049458dfaa48aa342e0b8
+  Thomas Flynn
+    Lion Statue - optimized (aqui: Leão de pedra)  https://sketchfab.com/3d-models/62662d27c94d4994b2479b8de3a66ca7
+  Virtual Museums of Małopolska
+    Armchair (aqui: Poltrona barroca)  https://sketchfab.com/3d-models/36bc06f43e3f485093a56842d36077ea
+    Cash register with a counting machine (aqui: Caixa registradora de bronze)  https://sketchfab.com/3d-models/6b6ecc33993d49939bd4c7633c795577
+    Frying pan (aqui: Tacho velho)  https://sketchfab.com/3d-models/d501c3ff798945cebee84d7944edb19d
+    Priest Karol Wojtyła’s sports shoes (aqui: Botas velhas)  https://sketchfab.com/3d-models/678f96cfadc741a3b260548eeb75954a
