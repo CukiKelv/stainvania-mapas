@@ -22,6 +22,8 @@ Khronos glTF Sample Assets (CC0)
 Fogo animado
   A chama é um desenho meu, simulado no computador. O arquivo que toca a animação
   foi adaptado do efeito da miniatura "Fire Small", do Workshop da Steam.
+- Névoa (tabua/nevoa1): pinturas, fumaça e pontos feitos pra este projeto. O arquivo do
+  efeito usa a mesma estrutura do fogo acima.
 
 Fontes (SIL Open Font License, via Fontsource)
   Neonderthaw, Tilt Neon, Bungee, Stardos Stencil, Noto Sans JP.
