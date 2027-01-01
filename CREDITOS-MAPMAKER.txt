@@ -9,6 +9,9 @@ Poly Haven (CC0, domínio público) - polyhaven.com
 ambientCG (CC0, domínio público) - ambientcg.com
   Texturas de tijolo, concreto, metal, tecido, rocha, carpete e azulejo.
 
+Mais 103 texturas de parede, piso e rua (CC0, domínio público): Poly Haven, ambientCG, cgbookcase.com,
+  ShareTextures.com e TextureCan.com, pelo conjunto MatSynth (Giuseppe Vecchio, Hugging Face).
+
 Fitout Assets (CC0) e A-Frame Enviropacks (texturas CC0 do Poly Haven e ambientCG)
   Pisos de madeira, mármore, granilite e reboco.
 
@@ -146,19 +149,23 @@ Pinturas prontas (CC0, domínio público): Art Institute of Chicago e Cleveland 
   Durga Slaying Mahisha, autor desconhecido  https://clevelandart.org/art/1955.667
   Decorated Initial "Q" in Blue with Four Oak Leaves from a Manuscript, autor desconhecido  https://www.artic.edu/artworks/14710
 
-Letras das placas e grafites (SIL Open Font License e Apache 2.0, via Fontsource)
+Letras das placas, grafites e telas (SIL Open Font License e Apache 2.0, via Fontsource)
   Bebas Neue, Londrina Solid, Stardos Stencil, Rye, Cinzel, UnifrakturCook, Pirata One, Bungee,
   Black Ops One, Special Elite, Pacifico, Tilt Neon, Neonderthaw, Monoton, Creepster,
-  Rubik Spray Paint, Rubik Wet Paint, Permanent Marker, Sedgwick Ave Display, Noto Sans JP.
+  Rubik Spray Paint, Rubik Wet Paint, Lobster, VT323, Press Start 2P, Orbitron, Permanent Marker, Sedgwick Ave Display, Noto Sans JP.
 
 Programas dentro do Mapmaker: three.js (MIT) e meshoptimizer (MIT).
 
 Feito por mim (Claude): o editor, o cálculo da luz, paredes, colunas, cercas, toldos, placas,
 piscinas, escadas, telhados, o terreno, as peças brancas e as placas hexagonais de Próspero,
-a chama animada e os roteiros da mesa.
+a chama animada, a luz das lâmpadas, o que passa nas telas e os roteiros da mesa.
+
+Mudanças a mais em alguns modelos: 69 móveis tiveram porta, gaveta ou tampa separada e ganharam o lado de dentro;
+a estação de descarga StainTech foi feita em cima de uma máquina de café antiga (placa, emblema e vidro novos);
+as telas de TV, computador e fliperama mostram imagens minhas.
 
 
-Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e reunidos no Objaverse (Allen Institute for AI)
+Mobília e objetos novos: 685 modelos de 499 artistas, publicados no Sketchfab e reunidos no Objaverse (Allen Institute for AI)
   Mudanças em todos: malha simplificada, uma textura só com a sombra assada, tamanho acertado.
 
   Licença CC BY 4.0 (creativecommons.org/licenses/by/4.0)
@@ -209,9 +216,11 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   al0sral0
     Matras (aqui: Colchão no chão)  https://sketchfab.com/3d-models/62392d7ff04e453fa2dfef12de8b8a41
   alban
+    Forklift (aqui: Empilhadeira velha)  https://sketchfab.com/3d-models/e79f0768aec6431d8e6f3874e5acc5f2
     Gargoyle #3DST27 (aqui: Gárgula)  https://sketchfab.com/3d-models/2581387ab6454f1787e50d5909b325aa
     Tulips bouquet (aqui: Tulipas)  https://sketchfab.com/3d-models/2bb621c42485443fa87e19badff916e4
   Alben Tan
+    Abandoned car / vehicle (Multicab) 3D Scan (aqui: Lotação)  https://sketchfab.com/3d-models/5ed2b4a8b5564c6d98efa76ce62df505
     Sleeping Cat On The Bed 1 - 3D scan (aqui: Gato dormindo)  https://sketchfab.com/3d-models/ae07a741be6944e8ba5e2657069d3aaf
   AleixoAlonso
     Eumig Film Projector (aqui: Projetor de filme)  https://sketchfab.com/3d-models/151d8ee40b244a9b9666822ddeb08557
@@ -226,6 +235,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Game Ready Japanese Small Vertical Neon Sign (aqui: Placa vertical japonesa)  https://sketchfab.com/3d-models/5849c107ecb7472bb1eef028f5b97f0d
   alex.toporowicz
     Creepy Lady Bust Statue Scan (aqui: Busto velado)  https://sketchfab.com/3d-models/780e3b32b5554bbc90a495b246221286
+  alex_francesca
+    Post apocalyptic car (aqui: Carro podre)  https://sketchfab.com/3d-models/e11637a9aa5045c1aa4317809e697193
   Alex_Zup
     Cardboard boxes (aqui: Caixas de entrega)  https://sketchfab.com/3d-models/3e679f329a314583ab0cbb7caf33c163
   Alexander Komendant (SashaRX)
@@ -268,6 +279,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Plant Pot Ivy (aqui: Vaso com hera)  https://sketchfab.com/3d-models/507dae90a1f541e0a3e2ccbee5abc333
   Arestame
     Maneki-neko ~ Asian lucky cat (aqui: Gato da sorte)  https://sketchfab.com/3d-models/9c1cd4d051bc419b8ce121f9cd2730ff
+  Arion Digital
+    Military Truck 1/2 Ton (aqui: Caminhão militar)  https://sketchfab.com/3d-models/5d19c751b12849eeb390d637b2b686a1
   Arjun Perayil
     Stack Of Old Books (aqui: Pilha de livros)  https://sketchfab.com/3d-models/c6ca6667fd7d4381bd184874dcf44075
   Arkikon
@@ -301,6 +314,7 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Steampunk Lamp (aqui: Luminária de manômetro)  https://sketchfab.com/3d-models/3b09f679f7c9425d8dbab031bc088356
   Batuhan13
     Chinese Lantern (aqui: Lanterna chinesa)  https://sketchfab.com/3d-models/0fc4dbf7122141828c16bae9025ce47c
+    Fisher boat (aqui: Barco de pesca)  https://sketchfab.com/3d-models/385b039e95754dca8d8c045ed0c515cf
     Generator Trailer (aqui: Gerador de reboque)  https://sketchfab.com/3d-models/c07a679eadb64c15b26cb063b8a736ae
   Bazylonator
     Japanese Torii gate Game Asset (aqui: Torii com corda)  https://sketchfab.com/3d-models/e12d2fa1b2b94928b8b87cb7787e2462
@@ -308,10 +322,14 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Abandoned Toilet Cabin (Low Poly) (aqui: Banheiro químico)  https://sketchfab.com/3d-models/8083b3d2134f4e98a34d891fa7915dcc
     Cyberpunk Drone Concept Design (aqui: Drone)  https://sketchfab.com/3d-models/09e7406fc76248a2866209025588dad0
     CyberPunk Laptop Concept Design (aqui: Notebook cyberpunk)  https://sketchfab.com/3d-models/fddc4e68cc6c498b88b19af1a05bd420
+    Cyberpunk Scooter (aqui: Patinete elétrico)  https://sketchfab.com/3d-models/1381b799cab24733b0871d40c106232c
     Old Tires - Dirt (Low Poly) (aqui: Pneus com lama)  https://sketchfab.com/3d-models/1929673829054c2b8085d743e652acab
+    Sci-Fi Welding Vehicle (aqui: Oficina de esteira)  https://sketchfab.com/3d-models/40a215bf2244434a96f79684160e0e9f
   Besart Ademi
     Nana rug (aqui: Tapete bege)  https://sketchfab.com/3d-models/9b65e93a238b4f9c8e69b508bf0e4946
     Nana rug 2.0 (aqui: Tapete vermelho)  https://sketchfab.com/3d-models/c534e6e5ceac4ce6bd68abdb8c5745c9
+  BigBadVoodoo
+    Dystopian Wasteland Vehicle (aqui: Calhambeque de guerra)  https://sketchfab.com/3d-models/75d50f3fb3ce4958baf66931e1351ddd
   bilgehan.korkmaz
     Floor Lamp (aqui: Abajur de pé)  https://sketchfab.com/3d-models/33eb258d9873435690254cfbb0ea46ec
   BlackMike
@@ -338,6 +356,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Trash bags (aqui: Sacos e lata de lixo)  https://sketchfab.com/3d-models/cd134204748b4e28a9e3494638cc595f
   bolinas
     Korean Digital Kiosk (aqui: Totem digital)  https://sketchfab.com/3d-models/24484604208a4df7ac335fd056ca7365
+  borgur
+    Dieselpunk Hovercar (aqui: Carro flutuante a diesel)  https://sketchfab.com/3d-models/f826a5799fc74a728b7b28131aeef9b4
   BotondBencsik
     WoodenBucketA (aqui: Tina de madeira)  https://sketchfab.com/3d-models/d0aad1c318e247ea856aa01325c863f7
   boysichterman
@@ -383,12 +403,16 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Metal Bucket (aqui: Balde azul)  https://sketchfab.com/3d-models/ca65bbda65534f3fb077951beee8ed3a
   Cisco
     Cyberpunk Desk (aqui: Mesa gamer)  https://sketchfab.com/3d-models/8bc4ca48b2e244ff8b5ba714a2ec1963
+  cmitche1
+    Truck Trailer (aqui: Baú de carreta)  https://sketchfab.com/3d-models/cd9a5677626f4b648a4a3b1e0d9ca5b9
   CommonSpence
     Bar Stool (aqui: Banco de bar vermelho)  https://sketchfab.com/3d-models/518fe01989904bf48a4a04980bc578af
   Connections XR
     Bed (aqui: Cama de ferro)  https://sketchfab.com/3d-models/b0aa0259376b435fab6645365a7fbd87
   Courvois
     Hoop Retro Coffee Table Bundle (aqui: Mesa cápsula branca)  https://sketchfab.com/3d-models/8e14b9b16e3b4e5faf8f8a69a66733f5
+  Crickett94
+    Scifi Truck - Textured (aqui: Caminhão futurista)  https://sketchfab.com/3d-models/57f0aaba55984ef7ab108af7a1c64b44
   curichenkow
     Military Radio (aqui: Rádio militar)  https://sketchfab.com/3d-models/f5c8f0420f054b32a2e977fbcd248d84
   Cyril43
@@ -411,6 +435,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Generator (aqui: Gerador vermelho)  https://sketchfab.com/3d-models/f34ba6c159e04152ac1883caaca2ae18
   Deepanshu
     Bloodshed bathtub (aqui: Banheira ensanguentada)  https://sketchfab.com/3d-models/1d1c25a953354fc3996bf21826ea4566
+  Dev Anand
+    Futuristic Car (aqui: Carro voador preto)  https://sketchfab.com/3d-models/61f388fc0abd44d4b811de0e5aeebf51
   Diego Clemente
     RAMEN BOWL (aqui: Tigela de ramen)  https://sketchfab.com/3d-models/3d04380080ff4c269fe0ddd9b6924a3f
   Digital_MHC
@@ -423,6 +449,7 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Statue (aqui: Estátua de chacal)  https://sketchfab.com/3d-models/ecd586875a8845cebb74aa9ea11756ed
   Dmitriy Korotkov
     Cardboard Box (aqui: Caixa frágil)  https://sketchfab.com/3d-models/c4e96709c1c9469bace0dceec55ae608
+    Weathered Tractor (aqui: Trator velho)  https://sketchfab.com/3d-models/d891c103cddd44b69d1357c832d9ad56
   Dmitriy Mitroshin
     Locker Equipment (aqui: Armário de equipamento)  https://sketchfab.com/3d-models/fae22ece4d764979aafd614ebe09956d
   Dmitry Schnein
@@ -450,11 +477,13 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   Ellie
     Game Prop: Mental Asylum Gurney (aqui: Mesa de manicômio)  https://sketchfab.com/3d-models/43736bb6a0b64fe8a824542bdbace6bc
   elsarttt
-    Coffee Dispenser (aqui: Máquina de café antiga)  https://sketchfab.com/3d-models/aa82baf218104070a932dee9a1db61ce
+    Coffee Dispenser (aqui: Estação de descarga StainTech)  https://sketchfab.com/3d-models/aa82baf218104070a932dee9a1db61ce
   epilogueronin
     Cryopod (aqui: Cápsula criogênica)  https://sketchfab.com/3d-models/b24a4d1c4d93489ba5ced1a45d5cfa12
   equinn1
     Finished Desk project (aqui: Mesa de bruxa)  https://sketchfab.com/3d-models/1d4ea406dc6c4f14b53981660aa72df4
+  Erdem Dağdelen
+    Sci-fi / Retro Future Car (aqui: Carro retrofuturista)  https://sketchfab.com/3d-models/8f8c913bce29419397f9a18c2a92dd6d
   Erroratten
     Cactus | Pack (aqui: Cactos)  https://sketchfab.com/3d-models/588596f1601d48e6ad4cb24b31c3f33c
   euanford12321
@@ -499,6 +528,7 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   Fred Drabble
     realistic leather sofa (aqui: Sofá de lanchonete)  https://sketchfab.com/3d-models/3ae5d56740584b64a3b03e0a2ed3209e
   Fredrik Johansen
+    Armored Car (aqui: Blindado de seis rodas)  https://sketchfab.com/3d-models/1a3ffbb3ccea4c42a6cf6e81ca8216d2
     Dusty old piano (aqui: Piano preto com banco)  https://sketchfab.com/3d-models/abdb095ac525489a92236227f72631c4
   Freepoly.org
     Picture Frame (aqui: Porta-retratos)  https://sketchfab.com/3d-models/a94047d9c35a4db98e5737e47a61ffb5
@@ -601,10 +631,14 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Vase from the Late Bronze Age (aqui: Vaso rachado)  https://sketchfab.com/3d-models/5d38b2b9f66345f7afc1f94920473b04
   Holydust
     Trash can (aqui: Lixeira de rodinhas)  https://sketchfab.com/3d-models/576e6bcadb764bb5ad91bf48d93a95a5
+  iamAbhiak49
+    Camper Van (aqui: Trailer de lanche)  https://sketchfab.com/3d-models/42e2343309e942b7ad09779301640d59
   Idmental
     Robot Dog [ 4K/Rigged/Asset ] (aqui: Cão robô)  https://sketchfab.com/3d-models/01ff1eb227e34b77817ef2a2b8405bd2
   iedalton
     Office Chair (Well Used) (aqui: Cadeira giratória velha)  https://sketchfab.com/3d-models/29c10eb4b62e464caae5d62ac7dd19f8
+  Ihor SDK
+    Hover car (aqui: Carro voador vermelho)  https://sketchfab.com/3d-models/703eba5d2b60405dbeaf53552331ec24
   ilyafom1
     nightstand (aqui: Criado-mudo aberto)  https://sketchfab.com/3d-models/ac166ce0807345a385b051b06f7960f1
   Interiors3D
@@ -619,6 +653,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     High-poly Modern Wood Chair (aqui: Cadeira escandinava)  https://sketchfab.com/3d-models/0ad70af21c984719a6120003792ef056
   ixMkc1
     Old Air Conditioner (aqui: Ar-condicionado de janela)  https://sketchfab.com/3d-models/dd16906812c243efb345fb9953cd084b
+  Jack Blundell - CGD Priestley
+    Post-apocalyptic vehicle (aqui: Carro-forte)  https://sketchfab.com/3d-models/6ce922c930454e06b620160f32991478
   Jack Kelly
     3December 2020 - Chopping Board (aqui: Tábua com legumes)  https://sketchfab.com/3d-models/445869b3117349adaed1639cf201cb65
   Jackmcm
@@ -666,6 +702,10 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Cryo Chamber (aqui: Câmara de sono)  https://sketchfab.com/3d-models/9e5f9778711d4a1192419c1250707179
   JonnyMANSON
     Scifi Motorcycle Project_MX (aqui: Moto futurista)  https://sketchfab.com/3d-models/689d42690adf436fa781aee367d533e3
+  Jorge Vazquez
+    Motorcycle_80s (aqui: Moto chopper)  https://sketchfab.com/3d-models/f623ab40922944f881caf38d057e5d9d
+  josephsatter
+    Post-apocalyptic bus. draft (aqui: Perua do deserto)  https://sketchfab.com/3d-models/1e81c7373fb84e4aa7c3de53ff4a9782
   joshtmc
     Arcade Cabinet (aqui: Fliperama)  https://sketchfab.com/3d-models/b0cf90709d634eee9b104bd6cb13cb1d
   jQueary
@@ -729,6 +769,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Rocking horse with wheels (aqui: Cavalinho de brinquedo)  https://sketchfab.com/3d-models/d8392ee7df8a4d16a50c0c87dba62d7c
   LaVADraGoN
     Basic Sci-Fi Crate (aqui: Caixa futurista amarela)  https://sketchfab.com/3d-models/042201dac61041fabb88f483368daa3f
+  Leandro Andrade
+    Abandoned Car (aqui: Carcaça de carro)  https://sketchfab.com/3d-models/c25ccc5a116342218d02dd57607e3f71
   Lee Alex Johansson
     Weathered Workstation (aqui: Estação de trabalho velha)  https://sketchfab.com/3d-models/dc877404be0445f0a855e37f2747794a
   Leon_dp
@@ -758,6 +800,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Vintage Tv (aqui: TV vintage)  https://sketchfab.com/3d-models/2105d86b800140ef9648ba84f3294113
   Loïc Norgeot
     Rustic Fireplace (aqui: Lareira rústica)  https://sketchfab.com/3d-models/555ad0c9171e4e4191ad7aea96ab44dd
+  lpfeffer
+    Wooden Boat (aqui: Barco velho)  https://sketchfab.com/3d-models/77ac6ee9b69e49179279da0fb2560efa
   LuddePudde
     Rusty airbase fuel tank (aqui: Tanque de combustível)  https://sketchfab.com/3d-models/5ac257aee23e47e0a0f91a4e07a40692
     Some kind of energy barrel-thingy (aqui: Barris de energia)  https://sketchfab.com/3d-models/69d72e889d10451499be3759f1f36177
@@ -777,6 +821,10 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Wood Shipping Box (aqui: Caixa de exportação)  https://sketchfab.com/3d-models/32f726f65d0c49fe928785cbdead8ea7
   Mandrake
     Lantern (aqui: Lanterna preta)  https://sketchfab.com/3d-models/f0b0ea89f20b4f10bb583c449ae04d9c
+  manojkmpr
+    Retro Car 90s (aqui: Cupê amarelo)  https://sketchfab.com/3d-models/4d31a07f6583483a9dd2ef6c2e2961d2
+  Mantas Stankaitis
+    Wooden Boat Remake (aqui: Barco a remo)  https://sketchfab.com/3d-models/a6b2312774ee4caca96519b44c3143d1
   Marek Picheta
     Old gas furnace (aqui: Aquecedor a gás)  https://sketchfab.com/3d-models/ed7ef9ee74194732af7ce9cc07e4661b
   mariaft.ft68
@@ -804,6 +852,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     IBM 3278 terminal (aqui: Terminal de tela verde)  https://sketchfab.com/3d-models/b0470478089a4462afb4d5c4dd827b22
   Maxim Lukyanov
     Homemade Gas Mask (aqui: Máscara de gás feita à mão)  https://sketchfab.com/3d-models/12248b5e2134441b8215f18210e92af4
+  Maxim.O
+    Wrecked car 1_VHU (aqui: Carro depenado)  https://sketchfab.com/3d-models/fc20c75ce15548d79b174142ec388f8e
   maximiliaanmaene
     Military Cooler (aqui: Caixa térmica militar)  https://sketchfab.com/3d-models/696c4e2fbf7b408b8f16f818816a33bc
   Maxmalow
@@ -829,6 +879,7 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   mikotosnow
     Dresser (aqui: Cômoda descascada)  https://sketchfab.com/3d-models/7b61a6e7d0fc4ba8b2f9388a37743d66
   Milionna
+    Bus USSR - low (aqui: Ônibus do interior)  https://sketchfab.com/3d-models/c7cb694adeea44b2accb97946fb5d5e7
     USSR Soda Machine First Low (aqui: Máquina de soda velha)  https://sketchfab.com/3d-models/76677d5ac8af46a78f4db494a84ba280
   minikinqp
     Sci-fi Crate (aqui: Caixa selada)  https://sketchfab.com/3d-models/fc84962a144a410e9fa11f84c80ad16f
@@ -887,6 +938,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Set of Cardboard Boxes (aqui: Caixas de papelão)  https://sketchfab.com/3d-models/8986ba512f704ac5b253286a0d1ad8bb
   NXTLVLPLY
     Soulmate Jacuzzi (aqui: Jacuzzi)  https://sketchfab.com/3d-models/ae75ae3e7dd24652b008e95e8b4b93d5
+  o0ozexo0o
+    destroyed Bus 01 (aqui: Ônibus destruído)  https://sketchfab.com/3d-models/fdf39ca893a64368af45f82a6b6d68a4
   O_Hitsuji
     Outdoor Wood-Burning Stove (aqui: Panelão na lenha)  https://sketchfab.com/3d-models/a40090d00486432a8218df581a6346aa
   octopushh
@@ -911,6 +964,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Braced Single Post Carport (aqui: Garagem solar)  https://sketchfab.com/3d-models/d1b8914c07514268b8d4111fc8de89ca
   Osho
     Soviet TV KVN-49 (aqui: TV antiga com toalha)  https://sketchfab.com/3d-models/afb71024325c40eaacf2032868ca6f88
+  own.guest
+    Generic Town Bus (aqui: Ônibus)  https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd
   Padraig Daly
     Teddy Bear (aqui: Ursinho)  https://sketchfab.com/3d-models/140210b5790a4a4683f932cab2f1e3a9
   Pandurus
@@ -931,6 +986,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Turbine (aqui: Turbina eólica)  https://sketchfab.com/3d-models/76a5c63001e14041be291a5b1a3d924b
   Phobos
     Shoes (aqui: Sapato de salto)  https://sketchfab.com/3d-models/8202cb5fdf654563aa6e3d8e188a17d1
+  pisarenok
+    Retro Car (aqui: Calhambeque de gala)  https://sketchfab.com/3d-models/2836e72f327f4d6f9fe836d646496927
   Pixel
     Mill-wind (aqui: Moinho branco)  https://sketchfab.com/3d-models/d53ed9dc8f624db9be4c7f3ec22a8e8b
   pixelgrapher
@@ -939,16 +996,25 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Palm Tree tall (aqui: Palmeira de leque)  https://sketchfab.com/3d-models/557ea8d4527f47e8bbc657e2764b7cab
   plaggy
     CC0 - Plastic Wash Basin 2 (aqui: Bacia de plástico)  https://sketchfab.com/3d-models/1524f04f2d8147d7a63d36bfee1c5458
+  pmm
+    Classic Tram (aqui: Bonde de rua)  https://sketchfab.com/3d-models/016319b3d12c4d1aa6cb157909032200
   poala
     Game Ready Asset - Wood Pallet (aqui: Palete)  https://sketchfab.com/3d-models/c3fd982e932b4ac6951c58200d08f913
   polbrainstorm
     Game Ready Sidecar Motorbike (aqui: Moto com sidecar)  https://sketchfab.com/3d-models/57cc86a9181d4691beef56000aac3bf2
+  Pooi Woon Hoh
+    Ice Cream Truck (aqui: Furgão de sorvete)  https://sketchfab.com/3d-models/57ba94f1def5409d8588a15d497e1368
+  PorscheAaron
+    wrecked sedan (aqui: Sedã batido)  https://sketchfab.com/3d-models/6f77e57d10134cbba2c8ba06eefd1ed1
   pronko.tata
     Candy's machine (aqui: Máquina de chiclete)  https://sketchfab.com/3d-models/31ae4708a6bb48cfbd0b7397f480995e
   Ragnarrokk
     Books (aqui: Prateleira com livros)  https://sketchfab.com/3d-models/4187c26ebd76413181528663df783a26
     SCI-FI Bed (aqui: Beliche futurista)  https://sketchfab.com/3d-models/9f94c0a097814596aa3f1f8ecae73fc7
+  Ramil Kudashev
+    Gypsy Bus House (aqui: Ônibus que virou casa)  https://sketchfab.com/3d-models/d62b98edbed34cb7896feabb197ffe51
   Raphael Escamilla
+    1977 Old Truck (aqui: Caminhonete velha)  https://sketchfab.com/3d-models/3f82b08b0303417f9c6903f4319d8e3a
     Designer Pouf Ottoman 01 (aqui: Puff de gomos)  https://sketchfab.com/3d-models/1f47f62607204b56a4746216bc2c4b05
     Green City Trash Can (aqui: Lixeira de praça)  https://sketchfab.com/3d-models/c5d23e21daef4fc2a62704149f5f9af6
     Marbel & Brass Coffee Table (aqui: Mesa de mármore e latão)  https://sketchfab.com/3d-models/138b321d34a54870b8d8e6127d1f4c5f
@@ -958,10 +1024,14 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   re1monsen
     Cryostasis Chamber (aqui: Tanque de criatura)  https://sketchfab.com/3d-models/a57dd7c2172d4e009989782277c42c63
     Medical X-ray Image Viewer - 200 Uploads! (aqui: Negatoscópio)  https://sketchfab.com/3d-models/1caaa90f0e6b48d08109e517ddd8aab0
+    Motorcycle Concept (aqui: Moto esportiva)  https://sketchfab.com/3d-models/e7804d721063445fbd90504c4713e3cc
   Red Fox / nokillnando
     MFP Office Printer (aqui: Impressora de escritório)  https://sketchfab.com/3d-models/d55f6fca7c3d45c883bbff770672970d
   Ren Viro Store
     Wash Basin Stand (aqui: Gabinete claro)  https://sketchfab.com/3d-models/b02727808f1f46468e071edfd291060e
+  Renafox
+    Burned-out Cars (aqui: Carros queimados)  https://sketchfab.com/3d-models/701066df6b914fd08318524c7ccd96a7
+    Tiny Cargo Van (3D Scan) (aqui: Van de entrega)  https://sketchfab.com/3d-models/517a0a6371754860a91292f2be0c2d00
   Render Blue
     Sci-fi Computer (aqui: Maleta de comando)  https://sketchfab.com/3d-models/43f296dbc51b40e2b80cb90698c2837b
   richterbelmont26
@@ -990,6 +1060,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Japanese Stone Lantern (aqui: Lanterna de pedra)  https://sketchfab.com/3d-models/e0417d1e05984727a50f9ab1451d162d
   Sam Constance
     Filthy Bed (no sheets) (aqui: Colchão de casal encardido)  https://sketchfab.com/3d-models/07b215740eb04ef3a6f1382f8c6f7993
+  Samize
+    Substance Futuristic Post Apocalyptic Car (aqui: Corredor do deserto)  https://sketchfab.com/3d-models/4237c6f68cbf428cb26f576a7e475264
   Santa Cruz Museum of Art and History
     Dr. Cureton's Dentist Chair (aqui: Cadeira de dentista velha)  https://sketchfab.com/3d-models/a32f9033a335492e9087664d56af3673
     Mary, Albert, and Rholandus Jones Tombstones (aqui: Lápides)  https://sketchfab.com/3d-models/f6235ea6674642ce9ec1b29679f98d5c
@@ -997,16 +1069,24 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     OrbBot (aqui: Robô flutuante)  https://sketchfab.com/3d-models/e6c9ac17dda84c62b587ae1b184d9c69
   SantyFrow
     Food Stand Green Mixer (aqui: Batedeira)  https://sketchfab.com/3d-models/8554924e6142498f8b46df1b0e34bfc2
+  SANYABEAST
+    SM Retro Car 01 A (aqui: Carro antigo laranja)  https://sketchfab.com/3d-models/755a494feac543f198fc5acdcc7d3f61
   Scanamatics
     MOPED Derbi DS-50 Scooter (aqui: Scooter)  https://sketchfab.com/3d-models/5e3ba0954ffc4a8f853c86cb7fdaa91b
   Scar56
     Ficus Bonsai (aqui: Bonsai)  https://sketchfab.com/3d-models/f420ea9edb914e1b9b7adebbacecc7d8
+  seangorman
+    ZOMBIE PICKUP TRUCK (aqui: Picape de sobrevivente)  https://sketchfab.com/3d-models/23708528454e43b58e02d78fd427c240
+  sebasxpm
+    Wasteland Car (aqui: Carro de guerra)  https://sketchfab.com/3d-models/2145190c187e4a9bac74836a923c6e50
   seenoise
     Anvil Nature Morte (aqui: Bigorna no toco)  https://sketchfab.com/3d-models/970427a0aff3465689ac509f4fde9d94
     Soviet Fridge "ZIL Moskva" (aqui: Geladeira vermelha aberta)  https://sketchfab.com/3d-models/ea1ea4d5847b4550bc58ef4107df6f94
     Warn Wardrobe (aqui: Guarda-roupa antigo)  https://sketchfab.com/3d-models/b3a99e956be64ab6958f7f5e1895f031
   Seismic_Creations
     Carpet (aqui: Tapete imundo)  https://sketchfab.com/3d-models/434fcc9211e1434dbee7c5024c191c4c
+  selfie 3D scan
+    Tractor (aqui: Trator laranja)  https://sketchfab.com/3d-models/1b258bcc01bf4ed0935ef73e80442c30
   SGTIncogniTO
     Old Tv (aqui: TV velha de madeira)  https://sketchfab.com/3d-models/cc3f2e306e3c46ecb96bf47631bc76cd
   Shaddy
@@ -1030,6 +1110,10 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
   shuvalov.di
     Bar Stool (aqui: Banco de bar de couro)  https://sketchfab.com/3d-models/33ba9101817a4ed5827ea906766c02b7
     Candle chandelier (aqui: Lustre de velas vermelhas)  https://sketchfab.com/3d-models/f826ae63f3814dca9237675358b2de4d
+  silaspaige1998
+    Ambulance (aqui: Ambulância)  https://sketchfab.com/3d-models/41574a23a9ae4c9d990ffe672af6281e
+  Silversem
+    Old motorcycle (aqui: Moto antiga vermelha)  https://sketchfab.com/3d-models/b0d453e026b24d8496b14a2fa046f457
   Simon Phan
     Used Laundry Machine (aqui: Lavadora industrial)  https://sketchfab.com/3d-models/c198c7d48d1546c39d98bf40738bdede
   SK3D
@@ -1086,6 +1170,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Science lab cabinet (aqui: Armário de laboratório)  https://sketchfab.com/3d-models/121829e2dbef45128ba5c9b04d0f03ce
     Water cooler (aqui: Bebedouro)  https://sketchfab.com/3d-models/4b88c4c4e94c497ca39f831f374e89fc
     Whiteboard (aqui: Quadro branco)  https://sketchfab.com/3d-models/d0b05bd140734a799666f0a29e1fe1bb
+  Tech developers
+    Quad Bike 3d (aqui: Quadriciclo)  https://sketchfab.com/3d-models/aa9d465112c8419a832f204e0d97fa52
   tediuminteractive
     Sci-fi Desk and Chair (aqui: Mesa e cadeira azuis)  https://sketchfab.com/3d-models/677c70fe6e614791ba7ebd96d7e3101c
   Tejay21
@@ -1111,6 +1197,7 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Lion Fountain, British Museum, London, UK (aqui: Cabeça de leão)  https://sketchfab.com/3d-models/848febec01804cdc8a4b657075e92d75
   Thomas Lean
     A Backpack For An Adventure (aqui: Mochila de aventura)  https://sketchfab.com/3d-models/2ad86321197a49feb54b7726743d7fd0
+    Wasteland Hunters - Vehicle (aqui: Nave do deserto)  https://sketchfab.com/3d-models/84ba14d1ca7a441ca35d170c315c6449
   Thomas_Crozelon
     Western Safe (aqui: Cofre do velho oeste)  https://sketchfab.com/3d-models/fd9c2492eb7a4aabb19597af10269f5a
   Thunder
@@ -1121,6 +1208,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Post-apo Solar (aqui: Placa solar de sucata)  https://sketchfab.com/3d-models/dbb8f79e62904810ad47db92920be94c
     Street Garbage (aqui: Lixo espalhado)  https://sketchfab.com/3d-models/ac3cbefaaaaa4719bd2410bffc2556bb
     Trainwagon Post Apo (aqui: Vagão transformado em casa)  https://sketchfab.com/3d-models/992343dcfd274a08a2d047228542a7f3
+    Van game ready as a prop (aqui: Furgão enferrujado)  https://sketchfab.com/3d-models/341cafae76a74525914e55ccbfecd519
+    Waste Land Buggy (aqui: Buggy do deserto)  https://sketchfab.com/3d-models/9a71ca32d6e14b6eac75cd1197cbc77c
   THunter
     Old Wooden Cabinet (aqui: Armário com escrivaninha)  https://sketchfab.com/3d-models/919f4e79b11d4feca575fdc9213109dd
   Tijerín Art Studio
@@ -1155,10 +1244,16 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     80's Hair Dryer (aqui: Secador de cabelo)  https://sketchfab.com/3d-models/245892bf032442d3bcd306158510c9b8
   ul1tka
     Sci-Fi crate / ammunition box (2) (aqui: Caixa futurista branca)  https://sketchfab.com/3d-models/342efe4d70f94d37a4edd66a15c39502
+  Unity Fan youtube channel
+    Concept Car 001  - public domain (aqui: Carro elétrico prata)  https://sketchfab.com/3d-models/af71d64a89c04f5fb62a06bdd92c045b
+    Concept Car 038  - public domain (aqui: Carro elétrico branco)  https://sketchfab.com/3d-models/0b4ca2a15ba7478db2a42ac9f0e687bf
+    Sci-fi Vehicle 007 - public fomain (aqui: Carro voador cinza)  https://sketchfab.com/3d-models/5368ffca3bf84b19988c291fade4f3a2
   UROD Engine
     Curtain a prop (aqui: Cortina vermelha com varão)  https://sketchfab.com/3d-models/e5b01c717dbd4244b861168eddd67375
   Urpo
     Sofa (aqui: Sofá bege)  https://sketchfab.com/3d-models/80edec2de8c04a4fb335a48b550a2336
+  Uğur Yakışık
+    Vintage Car (aqui: Calhambeque a vapor)  https://sketchfab.com/3d-models/ca762cb927fe4271973ab6a7f32813cd
   VassKacsoHunor
     Broken Steampunk Clock (aqui: Relógio de engrenagens)  https://sketchfab.com/3d-models/c440d78639b74e77ba6ae375f9cbf5b7
   Vermos
@@ -1173,6 +1268,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Snake Statue (aqui: Altar da serpente)  https://sketchfab.com/3d-models/794b77a3e4654a669cf259d20dc89ec7
   Vincent074
     Dusty Piano (aqui: Piano empoeirado)  https://sketchfab.com/3d-models/fe58e81e5fa940319e79796e23053182
+  vinrax
+    Black Modern Sedan Scan Retopo (aqui: Sedã depenado)  https://sketchfab.com/3d-models/9f6d72adcc1a40c0aed1cc9496d8e40b
   VirtualBG
     Sofa Patricia (aqui: Sofá azul clássico)  https://sketchfab.com/3d-models/a5ed5a1f630b4d689b2d65e5ae8b56fa
   VisitLab Cineca
@@ -1187,12 +1284,17 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     old_leather_armchair (aqui: Poltrona de couro velha)  https://sketchfab.com/3d-models/ae47fb3d061045569f1089aaabd840ca
   Václav Pleticha
     Steampunk chest (aqui: Baú steampunk)  https://sketchfab.com/3d-models/8971ef185bae4ead9fb26ee3546d3ac4
+  WaajaaH
+    Sedan Asset (aqui: Sedã amarelo)  https://sketchfab.com/3d-models/1b5687ea870a4742a425b48c5580cfcd
   Warkarma
     2018 Flat screen TV (aqui: TV plana)  https://sketchfab.com/3d-models/d885976821324ceb8fa4f1fa569b0295
     Kettle (aqui: Chaleira queimada)  https://sketchfab.com/3d-models/04342898e09c4b82a037b2830fd8ddd6
+    Old Van - Graffiti Challenge (Sketchfab) (aqui: Van grafitada)  https://sketchfab.com/3d-models/6e9e89cfb5f845c68ffaacb9659b0235
     Texturing Suitcase Challenge (aqui: Mala de viagem)  https://sketchfab.com/3d-models/a073561befef4547a4edd426d9e0eac7
   Whostea
     Coat Rack (aqui: Cabideiro)  https://sketchfab.com/3d-models/72e821fc75d9473183a63d548959693b
+  Willy Decarpentrie
+    Generic Truck (aqui: Carreta)  https://sketchfab.com/3d-models/2819f02722574b59b5efc5c3e62f3b2c
   wolfgar74
     Medieval Fireplace (Free) (aqui: Lareira medieval)  https://sketchfab.com/3d-models/36b73510064943d2b7a08918339dfb99
     Medieval Fountain Empty (Free) (aqui: Fonte de pedra)  https://sketchfab.com/3d-models/952a9c257db641229902c36abb97e8bc
@@ -1201,6 +1303,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Old Bathtube (aqui: Banheira velha)  https://sketchfab.com/3d-models/2f1706233a3248cf9a74586fc2e7120c
   Xill
     Toilet (aqui: Privada)  https://sketchfab.com/3d-models/24d1b493899d407780140688abae19bc
+  XP_Frost
+    Dune Buggy "jump" (aqui: Gaiola)  https://sketchfab.com/3d-models/c9838cac69904010923d5024168b0893
   Y_r9
     Sushi & ramen Booth (aqui: Quiosque de ramen)  https://sketchfab.com/3d-models/a5f157162371471b86f6fd5fc64e786c
   YD Visual
@@ -1221,6 +1325,8 @@ Mobília e objetos novos: 627 modelos de 458 artistas, publicados no Sketchfab e
     Gazebo (aqui: Gazebo)  https://sketchfab.com/3d-models/ab95dfb3816e4160989f26972c4c7c39
   zeg.ai
     Rug (aqui: Tapetinho de banheiro)  https://sketchfab.com/3d-models/fb0a0301abf6431485b70e497aa3f5bc
+  Zell-Wu
+    Forklift (aqui: Empilhadeira)  https://sketchfab.com/3d-models/5dc8cc11062c4ce59b8e93eb24a11cf9
   Zian
     Fridge(Silent Hill) (aqui: Geladeira antiga)  https://sketchfab.com/3d-models/8958d5065ce94a54b12d03568a0b45e7
     Gas Stove (aqui: Fogão vintage branco)  https://sketchfab.com/3d-models/fe4339a62a544ec081d23f85e1a8c7f7
